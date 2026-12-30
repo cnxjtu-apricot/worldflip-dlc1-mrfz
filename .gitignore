@@ -1,0 +1,48 @@
+# Local workspace, build outputs and previous test locations
+/local/
+/build/
+/.review/
+/artificial test/
+/game/checks/
+/game/C
+*.log
+*.tmp
+*.zip
+*.apk
+*.aab
+*.idsig
+*.pck
+*.exe
+*.mp4
+*.webm
+*.mov
+
+# Godot import settings (*.import and *.uid) belong in Git.
+.godot/
+.import/
+export_credentials.cfg
+
+# Signing keys, profiles and credentials
+.env
+.env.*
+!.env.example
+*.dpapi
+*.keystore
+*.jks
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Local editing and authoring
+.vscode/
+.idea/
+.temp/
+__pycache__/
+*.py[cod]
+node_modules/
+*.blend[0-9]*
+*.lnk
+Thumbs.db
+.DS_Store
+/content/角色设计/预览/

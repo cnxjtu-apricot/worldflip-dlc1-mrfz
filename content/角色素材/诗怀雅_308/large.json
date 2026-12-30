@@ -1,0 +1,2110 @@
+{
+  "id": "char_308_swire",
+  "name": "诗怀雅",
+  "skill": "协同作战",
+  "window": "7秒",
+  "seconds": 7,
+  "sourceSize": [
+    31,
+    32
+  ],
+  "columns": 8,
+  "count": 50,
+  "frameSize": [
+    63,
+    64
+  ],
+  "effectsSize": [
+    224,
+    192
+  ],
+  "bodyTopLeft": [
+    48,
+    64
+  ],
+  "sheet": "large",
+  "clips": [
+    {
+      "key": "front_idle",
+      "move": "idle",
+      "back": false,
+      "title": "待机呼吸",
+      "ms": [
+        410,
+        230,
+        310,
+        270,
+        95,
+        380
+      ],
+      "loop": true,
+      "start": 0,
+      "count": 6,
+      "events": [],
+      "view": [
+        61,
+        78,
+        36,
+        31
+      ]
+    },
+    {
+      "key": "front_walk",
+      "move": "walk",
+      "back": false,
+      "title": "随队移动",
+      "ms": [
+        110,
+        110,
+        110,
+        110
+      ],
+      "loop": true,
+      "start": 6,
+      "count": 4,
+      "events": [],
+      "view": [
+        62,
+        79,
+        41,
+        33
+      ]
+    },
+    {
+      "key": "front_deploy",
+      "move": "deploy",
+      "back": false,
+      "title": "部署落地",
+      "ms": [
+        100,
+        80,
+        110,
+        160
+      ],
+      "loop": false,
+      "start": 10,
+      "count": 4,
+      "events": [
+        {
+          "frame": 2,
+          "event": "land",
+          "ms": 180
+        }
+      ],
+      "view": [
+        62,
+        72,
+        37,
+        37
+      ]
+    },
+    {
+      "key": "front_launch",
+      "move": "launch",
+      "back": false,
+      "title": "蓄力起弹",
+      "ms": [
+        140,
+        70,
+        95
+      ],
+      "loop": false,
+      "start": 14,
+      "count": 3,
+      "events": [],
+      "view": [
+        62,
+        74,
+        40,
+        35
+      ]
+    },
+    {
+      "key": "front_hurt",
+      "move": "hurt",
+      "back": false,
+      "title": "受击回稳",
+      "ms": [
+        65,
+        90,
+        130
+      ],
+      "loop": false,
+      "start": 17,
+      "count": 3,
+      "events": [],
+      "view": [
+        62,
+        80,
+        36,
+        38
+      ]
+    },
+    {
+      "key": "front_down",
+      "move": "down",
+      "back": false,
+      "title": "失衡退场",
+      "ms": [
+        80,
+        100,
+        130,
+        240
+      ],
+      "loop": false,
+      "start": 20,
+      "count": 4,
+      "events": [],
+      "view": [
+        60,
+        80,
+        36,
+        44
+      ]
+    },
+    {
+      "key": "front_victory",
+      "move": "victory",
+      "back": false,
+      "title": "胜利庆祝",
+      "ms": [
+        110,
+        120,
+        110,
+        380,
+        150,
+        210
+      ],
+      "loop": false,
+      "start": 24,
+      "count": 6,
+      "events": [],
+      "view": [
+        53,
+        79,
+        53,
+        30
+      ]
+    },
+    {
+      "key": "front_ready",
+      "move": "ready",
+      "back": false,
+      "title": "就绪持姿",
+      "ms": [
+        300,
+        290
+      ],
+      "loop": true,
+      "start": 30,
+      "count": 2,
+      "events": [],
+      "view": [
+        64,
+        66,
+        32,
+        43
+      ]
+    },
+    {
+      "key": "front_attack",
+      "move": "attack",
+      "back": false,
+      "title": "普通攻击",
+      "ms": [
+        90,
+        85,
+        75,
+        65,
+        100,
+        150
+      ],
+      "loop": false,
+      "start": 32,
+      "count": 6,
+      "events": [
+        {
+          "frame": 3,
+          "event": "release",
+          "ms": 250
+        }
+      ],
+      "view": [
+        52,
+        68,
+        74,
+        58
+      ]
+    },
+    {
+      "key": "front_skill",
+      "move": "skill",
+      "back": false,
+      "title": "技能释放",
+      "ms": [
+        130,
+        115,
+        120,
+        90,
+        95,
+        125,
+        130,
+        180
+      ],
+      "loop": false,
+      "start": 38,
+      "count": 8,
+      "events": [
+        {
+          "frame": 3,
+          "event": "release",
+          "ms": 365
+        }
+      ],
+      "view": [
+        40,
+        52,
+        118,
+        100
+      ]
+    },
+    {
+      "key": "front_hold",
+      "move": "hold",
+      "back": false,
+      "title": "技能维持",
+      "ms": [
+        150,
+        120,
+        100,
+        150
+      ],
+      "loop": true,
+      "start": 46,
+      "count": 4,
+      "events": [],
+      "view": [
+        56,
+        60,
+        64,
+        52
+      ]
+    }
+  ],
+  "anchors": [
+    {
+      "tag": "front_idle",
+      "frame": 0,
+      "ms": 410,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          37,
+          40
+        ],
+        "tip": [
+          37,
+          40
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          85,
+          104
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_idle",
+      "frame": 1,
+      "ms": 230,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          37,
+          39
+        ],
+        "tip": [
+          37,
+          39
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          85,
+          103
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_idle",
+      "frame": 2,
+      "ms": 310,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          35,
+          37
+        ],
+        "tip": [
+          35,
+          37
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          83,
+          101
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_idle",
+      "frame": 3,
+      "ms": 270,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          34,
+          37
+        ],
+        "tip": [
+          34,
+          37
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          82,
+          101
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_idle",
+      "frame": 4,
+      "ms": 95,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          34,
+          39
+        ],
+        "tip": [
+          34,
+          39
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          82,
+          103
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_idle",
+      "frame": 5,
+      "ms": 380,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          37,
+          40
+        ],
+        "tip": [
+          37,
+          40
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          85,
+          104
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_walk",
+      "frame": 0,
+      "ms": 110,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          37,
+          40
+        ],
+        "tip": [
+          48,
+          28
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          96,
+          92
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_walk",
+      "frame": 1,
+      "ms": 110,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          38,
+          38
+        ],
+        "tip": [
+          52,
+          46
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          100,
+          110
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_walk",
+      "frame": 2,
+      "ms": 110,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          37,
+          40
+        ],
+        "tip": [
+          48,
+          28
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          96,
+          92
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_walk",
+      "frame": 3,
+      "ms": 110,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          36,
+          36
+        ],
+        "tip": [
+          45,
+          22
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          93,
+          86
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_deploy",
+      "frame": 0,
+      "ms": 100,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          34,
+          32
+        ],
+        "tip": [
+          24,
+          19
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          72,
+          83
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_deploy",
+      "frame": 1,
+      "ms": 80,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          30,
+          37
+        ],
+        "tip": [
+          15,
+          30
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          63,
+          94
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_deploy",
+      "frame": 2,
+      "ms": 110,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          37,
+          35
+        ],
+        "tip": [
+          49,
+          24
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          97,
+          88
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_deploy",
+      "frame": 3,
+      "ms": 160,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          37,
+          40
+        ],
+        "tip": [
+          48,
+          28
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          96,
+          92
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_launch",
+      "frame": 0,
+      "ms": 140,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          30,
+          41
+        ],
+        "tip": [
+          15,
+          34
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          63,
+          98
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_launch",
+      "frame": 1,
+      "ms": 70,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          39,
+          30
+        ],
+        "tip": [
+          51,
+          19
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          99,
+          83
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_launch",
+      "frame": 2,
+      "ms": 95,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          39,
+          30
+        ],
+        "tip": [
+          52,
+          21
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          100,
+          85
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_hurt",
+      "frame": 0,
+      "ms": 65,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          35,
+          37
+        ],
+        "tip": [
+          44,
+          23
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          92,
+          87
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_hurt",
+      "frame": 1,
+      "ms": 90,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          32,
+          42
+        ],
+        "tip": [
+          22,
+          29
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          70,
+          93
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_hurt",
+      "frame": 2,
+      "ms": 130,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          36,
+          40
+        ],
+        "tip": [
+          48,
+          51
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          96,
+          115
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_down",
+      "frame": 0,
+      "ms": 80,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          34,
+          40
+        ],
+        "tip": [
+          46,
+          51
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          94,
+          115
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_down",
+      "frame": 1,
+      "ms": 100,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          32,
+          42
+        ],
+        "tip": [
+          22,
+          29
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          70,
+          93
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_down",
+      "frame": 2,
+      "ms": 130,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          32,
+          44
+        ],
+        "tip": [
+          44,
+          55
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          92,
+          119
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_down",
+      "frame": 3,
+      "ms": 240,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          32,
+          46
+        ],
+        "tip": [
+          44,
+          57
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          92,
+          121
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_victory",
+      "frame": 0,
+      "ms": 110,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          37,
+          40
+        ],
+        "tip": [
+          48,
+          28
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          96,
+          92
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_victory",
+      "frame": 1,
+      "ms": 120,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          35,
+          41
+        ],
+        "tip": [
+          45,
+          28
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          93,
+          92
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_victory",
+      "frame": 2,
+      "ms": 110,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          38,
+          39
+        ],
+        "tip": [
+          49,
+          27
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          97,
+          91
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_victory",
+      "frame": 3,
+      "ms": 380,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          37,
+          38
+        ],
+        "tip": [
+          46,
+          24
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          94,
+          88
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_victory",
+      "frame": 4,
+      "ms": 150,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          37,
+          39
+        ],
+        "tip": [
+          46,
+          25
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          94,
+          89
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_victory",
+      "frame": 5,
+      "ms": 210,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          37,
+          40
+        ],
+        "tip": [
+          48,
+          28
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          96,
+          92
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_ready",
+      "frame": 0,
+      "ms": 300,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          34,
+          40
+        ],
+        "tip": [
+          24,
+          27
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          72,
+          91
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_ready",
+      "frame": 1,
+      "ms": 290,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          28,
+          26
+        ],
+        "tip": [
+          24,
+          10
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          72,
+          74
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_attack",
+      "frame": 0,
+      "ms": 90,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          37,
+          40
+        ],
+        "tip": [
+          48,
+          28
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          96,
+          92
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_attack",
+      "frame": 1,
+      "ms": 85,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          29,
+          40
+        ],
+        "tip": [
+          14,
+          33
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          62,
+          97
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_attack",
+      "frame": 2,
+      "ms": 75,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          35,
+          33
+        ],
+        "tip": [
+          47,
+          22
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          95,
+          86
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_attack",
+      "frame": 3,
+      "ms": 65,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          44,
+          36
+        ],
+        "tip": [
+          60,
+          36
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          108,
+          100
+        ],
+        "impact": [
+          106,
+          96
+        ],
+        "targets": [
+          [
+            106,
+            96
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "front_attack",
+      "frame": 4,
+      "ms": 100,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          44,
+          41
+        ],
+        "tip": [
+          57,
+          49
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          105,
+          113
+        ],
+        "impact": [
+          106,
+          96
+        ],
+        "targets": [
+          [
+            106,
+            96
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "front_attack",
+      "frame": 5,
+      "ms": 150,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          37,
+          40
+        ],
+        "tip": [
+          48,
+          28
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          96,
+          92
+        ],
+        "impact": [
+          106,
+          96
+        ],
+        "targets": [
+          [
+            106,
+            96
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "front_skill",
+      "frame": 0,
+      "ms": 130,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          34,
+          41
+        ],
+        "tip": [
+          24,
+          28
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          72,
+          92
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_skill",
+      "frame": 1,
+      "ms": 115,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          27,
+          35
+        ],
+        "tip": [
+          17,
+          22
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          65,
+          86
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_skill",
+      "frame": 2,
+      "ms": 120,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          25,
+          25
+        ],
+        "tip": [
+          21,
+          9
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          69,
+          73
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_skill",
+      "frame": 3,
+      "ms": 90,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          43,
+          34
+        ],
+        "tip": [
+          59,
+          34
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          107,
+          98
+        ],
+        "impact": [
+          128,
+          96
+        ],
+        "targets": [
+          [
+            128,
+            96
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "front_skill",
+      "frame": 4,
+      "ms": 95,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          44,
+          39
+        ],
+        "tip": [
+          57,
+          47
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          105,
+          111
+        ],
+        "impact": [
+          128,
+          96
+        ],
+        "targets": [
+          [
+            128,
+            96
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "front_skill",
+      "frame": 5,
+      "ms": 125,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          42,
+          40
+        ],
+        "tip": [
+          57,
+          45
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          105,
+          109
+        ],
+        "impact": [
+          128,
+          96
+        ],
+        "targets": [
+          [
+            128,
+            96
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "front_skill",
+      "frame": 6,
+      "ms": 130,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          40,
+          36
+        ],
+        "tip": [
+          53,
+          27
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          101,
+          91
+        ],
+        "impact": [
+          128,
+          96
+        ],
+        "targets": [
+          [
+            128,
+            96
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "front_skill",
+      "frame": 7,
+      "ms": 180,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          37,
+          40
+        ],
+        "tip": [
+          48,
+          28
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          96,
+          92
+        ],
+        "impact": [
+          128,
+          96
+        ],
+        "targets": [
+          [
+            128,
+            96
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "front_hold",
+      "frame": 0,
+      "ms": 150,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          37,
+          40
+        ],
+        "tip": [
+          48,
+          28
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          96,
+          92
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_hold",
+      "frame": 1,
+      "ms": 120,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          27,
+          26
+        ],
+        "tip": [
+          23,
+          10
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          71,
+          74
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_hold",
+      "frame": 2,
+      "ms": 100,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          43,
+          35
+        ],
+        "tip": [
+          59,
+          35
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          107,
+          99
+        ],
+        "impact": null,
+        "targets": []
+      }
+    },
+    {
+      "tag": "front_hold",
+      "frame": 3,
+      "ms": 150,
+      "body": {
+        "foot": [
+          31,
+          44
+        ],
+        "pivot": [
+          31,
+          32
+        ],
+        "grip": [
+          39,
+          36
+        ],
+        "tip": [
+          52,
+          27
+        ]
+      },
+      "fx": {
+        "pivot": [
+          79,
+          96
+        ],
+        "tip": [
+          100,
+          91
+        ],
+        "impact": null,
+        "targets": []
+      }
+    }
+  ]
+}

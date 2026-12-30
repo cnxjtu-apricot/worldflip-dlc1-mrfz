@@ -1,0 +1,1 @@
+{"circles":[],"matrices":[],"points":[],"rectangles":[],"sequences":[{"begin":1,"end":40,"kind":"pass","name":"neutral"},{"begin":41,"end":68,"kind":"once","name":"end"}],"sounds":[{"begin":2,"end":-1,"loop":1,"path":"sound_effect/dark/se_dark_large_explosion","volume":-1}]}

@@ -1,0 +1,1 @@
+{"circles":[],"matrices":[],"points":[],"rectangles":[],"sequences":[{"begin":1,"end":15,"kind":"pass","name":"neutral"},{"begin":16,"end":32,"kind":"once","name":"end"}],"sounds":[{"begin":2,"end":-1,"loop":1,"path":"sound_effect/slash/se_slash_metal_claw","volume":-1}]}

@@ -1,0 +1,35 @@
+; World Flipper / Rhodes Island labyrinth expedition.
+config_version=5
+
+[application]
+config/name="摇曳的迷宫 · 回返信标"
+config/version="0.2.4"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+config/icon="res://assets/interface/app_icon.png"
+boot_splash/show_image=false
+
+[debug]
+file_logging/enable_file_logging=true
+
+[display]
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/size/window_width_override=432
+window/size/window_height_override=768
+window/stretch/mode="canvas_items"
+window/handheld/orientation=1
+
+[input_devices]
+pointing/emulate_mouse_from_touch=true
+pointing/android/disable_scroll_deadzone=true
+
+[physics]
+common/physics_ticks_per_second=120
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+textures/canvas_textures/default_texture_filter=0
+environment/defaults/default_clear_color=Color(0.06, 0.09, 0.12, 1)

@@ -1,0 +1,114 @@
+{
+  "frames": [
+    {
+      "file": "f00.png",
+      "end": 22,
+      "offset": [
+        -98,
+        -100
+      ]
+    },
+    {
+      "file": "f01.png",
+      "end": 32,
+      "offset": [
+        -17,
+        -29
+      ]
+    },
+    {
+      "file": "f02.png",
+      "end": 34,
+      "offset": [
+        -17,
+        -29
+      ]
+    },
+    {
+      "file": "f03.png",
+      "end": 36,
+      "offset": [
+        -17,
+        -29
+      ]
+    },
+    {
+      "file": "f04.png",
+      "end": 38,
+      "offset": [
+        -17,
+        -29
+      ]
+    },
+    {
+      "file": "f05.png",
+      "end": 40,
+      "offset": [
+        -17,
+        -29
+      ]
+    },
+    {
+      "file": "f06.png",
+      "end": 42,
+      "offset": [
+        -17,
+        -29
+      ]
+    },
+    {
+      "file": "f07.png",
+      "end": 64,
+      "offset": [
+        -98,
+        -100
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "begin": 1,
+      "end": 10,
+      "name": "deactivate",
+      "kind": "once"
+    },
+    {
+      "begin": 11,
+      "end": 22,
+      "name": "open",
+      "kind": "pass"
+    },
+    {
+      "begin": 23,
+      "end": 32,
+      "name": "activate",
+      "kind": "once"
+    },
+    {
+      "begin": 33,
+      "end": 42,
+      "name": "touch",
+      "kind": "pass"
+    },
+    {
+      "begin": 43,
+      "end": 52,
+      "name": "off",
+      "kind": "once"
+    },
+    {
+      "begin": 53,
+      "end": 64,
+      "name": "close",
+      "kind": "goto",
+      "target": "deactivate"
+    }
+  ],
+  "native_frame": {
+    "name": "battle/field_object/world_tree/tree_forest/yakumono/dash_panel/.gen/smart/f",
+    "scale": 2,
+    "smoothing": false,
+    "x": -98,
+    "y": -100
+  }
+}

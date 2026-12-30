@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>干员图鉴 · 角色素材</title>
+<style>
+*{box-sizing:border-box}html{background:#0f171e;color:#ece8db;font:15px/1.55 "Microsoft YaHei",sans-serif;color-scheme:dark}
+body{max-width:1536px;margin:auto;padding:0 clamp(14px,3vw,48px) 32px}a{color:#98dbce;text-decoration:none}a:hover{text-decoration:underline}
+header,.row,nav,.controls,.heading,.links{display:flex;align-items:center;flex-wrap:wrap;gap:11px}
+header{justify-content:space-between;padding:22px 0;border-bottom:1px solid #33404c}h1,h2,p{margin:0}
+h1{font-size:21px;letter-spacing:2px}small{color:#a9bac7;font-size:13px}nav,.links{font-size:14px;gap:19px}
+main{display:grid;grid-template-columns:222px 1fr;gap:clamp(18px,2.3vw,42px);margin-top:22px}
+input,button,select{font:inherit;line-height:1.35;padding:9px 13px;border-radius:5px;border:1px solid #354450;background:#1d2b36;color:#e8edf1;min-width:0}
+button,select{cursor:pointer}button:hover,select:hover{background:#2e4150}button:focus-visible,input:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid #a1ede0;outline-offset:1px}
+#find{width:100%;padding:12px}#list{margin-top:9px;display:flex;flex-direction:column;max-height:calc(100dvh - 180px);overflow:auto;scrollbar-color:#475a6b transparent;gap:3px;padding-right:5px}
+#list button{display:flex;text-align:left;align-items:center;padding:2px;border:1px solid transparent;background:transparent;gap:7px}
+#list button:hover{background:#192733}#list button[aria-current=true]{background:#243b43;border-color:#609990;color:#cefff5}
+#list b{font-size:15px;font-weight:600;flex:1}#list small{display:block;font-weight:400;margin-top:3px}
+article,aside{min-width:0}.heading{justify-content:space-between;margin:0 0 16px}h2{font-size:28px}.heading small{letter-spacing:1px}#skill{color:#ffc782;font-size:19px;font-weight:600}
+.screens{display:grid;grid-template-columns:1.15fr 1fr;gap:9px}
+.screen{background:radial-gradient(ellipse at 50% 45%,#304254,#192532 78%);display:grid;grid-template-rows:auto 1fr;min-width:0;overflow:hidden;border-radius:7px}
+.screen .row{padding:12px 16px 2px;justify-content:space-between;font-size:13px;color:#c3d3de}
+.screen a:not(.row a){display:flex;align-items:center}
+#art{width:100%;display:block}canvas{display:block;margin:auto;width:100%;max-width:600px;image-rendering:pixelated}
+.controls{gap:9px;margin:14px 0}.controls>select{flex:1}#play{background:#9cdccd;border-color:#9cdccd;color:#112429;font-weight:700;min-width:76px}#speed{flex:0 0 auto}
+#steps{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:5px}
+#steps button{border-radius:3px;padding:7px 0;position:relative;font:14px/1.5 Consolas,monospace}
+#steps button[data-event]{border-bottom:3px solid #ffd499;padding-bottom:5px}
+#steps button[aria-current=true]{background:#32665f;color:#fff;border-color:#88cebf}
+#steps button[data-event][aria-current=true]{border-bottom-color:#ffd499}
+#clock{padding:9px 0 14px;font-size:13px;color:#b5c8d5;font-variant-numeric:tabular-nums}
+.card{border-left:3px solid #799eaa;background:#192733;padding:15px 18px}#cue{font-weight:600;margin-bottom:6px;color:#f6ebd5}
+#text{font-size:14px;color:#bfd0de;line-height:1.8}#trigger{color:#95ddcb;font-size:13px;margin-top:7px}
+.links{padding:13px 0;gap:9px 18px}.error{color:#ffb696}
+@media(max-width:1000px){main{grid-template-columns:173px 1fr}#list button{gap:2px}.controls>select{flex:1 0 auto}}
+@media(max-width:760px){header{padding:12px 0}main{display:block;margin-top:12px}#list{flex-direction:row;overflow:auto;margin:5px 0 13px;padding-bottom:4px}#list button{min-width:136px}.heading{gap:4px 11px}h2{font-size:22px}#skill{font-size:16px}.screen .row{padding:7px;font-size:12px;gap:2px}.controls{gap:5px}.controls button,.controls select{font-size:14px;padding:9px 7px}#play{min-width:60px}nav{gap:12px}#find{padding:8px 10px}}
+@media(max-width:550px){.screens{grid-template-columns:1fr}.screen:first-child a:last-child{justify-content:center}#art{max-height:24vh;width:auto;max-width:100%;object-fit:contain}canvas{max-height:35vh;object-fit:contain}.heading small{font-size:12px}#steps{gap:3px}}
+[hidden]{display:none!important}
+header small{font-variant-numeric:tabular-nums}
+#directory{font-family:Consolas,"Microsoft YaHei",sans-serif;word-break:break-all}
+#list{max-height:calc(100vh - 244px);max-height:calc(100dvh - 244px);min-height:200px}
+#list button{display:grid;grid-template-columns:50px minmax(0,1fr);min-height:64px;padding:5px 4px}
+#list b{overflow-wrap:anywhere}
+#list img{width:44px;height:46px;object-fit:contain;image-rendering:pixelated;justify-self:center}
+#list .marked{color:#a2dcca}
+.tabs{display:flex;gap:5px;margin:0 0 9px}
+.tabs button{flex:1;padding:9px 4px;font-size:14px}
+button[aria-pressed=true]{background:#294d4c;border-color:#66afa3;color:#defaf5}
+#sources{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:16px}
+#sources .tile{display:flex;align-items:center;justify-content:center;min-height:clamp(252px,31vh,380px)}
+#sources img{height:192px;width:auto;max-width:96%;image-rendering:pixelated;object-fit:contain}
+#sources .screen .row{gap:3px}
+#filterStatus{margin-top:7px;display:block}
+#originals{padding:6px 12px;font-size:14px}
+#noMatch{margin:10px auto;min-height:56px;color:#c0d5e3}
+#searchAll{width:100%;margin:9px 0;color:#a6eadc}
+#sourceLinks{padding-bottom:6px}
+#sourceLinks strong,#actionLinks strong{font-size:14px;color:#c2cdd4;font-weight:500}
+.links a{overflow-wrap:anywhere}
+#actionLinks{padding-top:6px}
+#trigger:empty,#cue:empty,#text:empty{display:none}
+@media(max-width:1040px) and (min-width:761px){
+ #list button{grid-template-columns:39px minmax(0,1fr);padding:5px 1px}
+ #list img{width:36px;height:40px}
+ .tabs button{font-size:13px;padding:8px 2px}
+ #list b{font-size:14px}
+}
+@media(max-width:760px){
+ header{gap:6px}
+ nav{gap:11px}
+ .tabs{margin-bottom:6px}
+ #list{min-height:0;max-height:88px;padding:0 0 4px}
+ #list:not(:empty){height:78px}
+ #list button{grid-template-columns:42px minmax(0,1fr);flex:none;min-width:142px;max-width:236px;min-height:63px}
+ #list img{width:38px;height:40px}
+ #list b{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+ #filterStatus{margin-top:4px}
+ #sources img{height:clamp(94px,28vw,178px)}
+ #sources .tile{min-height:clamp(162px,42vw,240px)}
+ .heading{margin-bottom:10px}
+ .screen{border-radius:6px}
+ .links{gap:8px 12px}
+ #originals{font-size:13px;padding:6px 8px}
+ #directory{font-size:13px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="row"><h1>干员图鉴</h1><small id="total"></small></div>
+ <nav><a href="正面总览.html">正面总览</a><a id="directory" target="_blank" rel="noopener"></a><button id="originals" aria-pressed="false">查看正面稿</button></nav>
+</header>
+<main>
+<aside>
+ <div class="tabs" role="group" aria-label="素材范围">
+  <button id="animated" aria-pressed="true">有动作</button><button id="all" aria-pressed="false">全部</button>
+ </div>
+ <input id="find" type="search" placeholder="搜名字、编号、职业或技能" aria-label="搜索干员、编号、星级、职业或技能">
+ <small id="filterStatus" aria-live="polite"></small>
+ <div id="noMatch" hidden>未找到匹配干员<button id="searchAll" hidden>在全部干员中查找</button></div>
+ <div id="list" aria-label="干员列表"></div>
+</aside>
+<article>
+<div class="heading"><div class="row"><h2 id="name"></h2><small id="role"></small></div><div id="skill"></div></div>
+<div id="sources" hidden>
+ <section class="screen">
+  <div class="row">弹珠人 <small>15 × 16</small></div>
+  <a class="tile" id="zoomSmall" target="_blank" rel="noopener"><img id="originalSmall" alt=""></a>
+ </section>
+ <section class="screen">
+  <div class="row">细绘版 <small>31 × 32</small></div>
+  <a class="tile" id="zoomLarge" target="_blank" rel="noopener"><img id="originalLarge" alt=""></a>
+ </section>
+</div>
+<div id="motion">
+<div class="screens">
+<section class="screen"><div class="row">释放立绘 <a id="open" target="_blank">查看原图</a></div><a id="zoom" target="_blank"><img id="art" alt="释放立绘"></a></section>
+<section class="screen"><div class="row"><span id="title"></span><small id="dim"></small></div><canvas id="stage" width="672" height="576" aria-label="动作逐帧预览"></canvas></section>
+</div>
+<div class="controls">
+<select aria-label="动作" id="move"></select>
+<select aria-label="尺寸和朝向" id="view"><option value="large">细绘 · 正面</option><option value="small">弹珠 · 正面</option><option value="back">弹珠 · 背面</option></select>
+<select aria-label="图层" id="layer"><option value="_fx">完整演出</option><option value="">角色动作</option><option value="_gear">装备与手臂</option><option value="_shadow">地影</option><option value="_effects">全部特效</option><option value="_under">后景</option><option value="_flash">出手</option><option value="_trail">轨迹</option><option value="_hit">命中</option></select>
+<select aria-label="速度" id="speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+<button id="prev" title="左方向键">上帧</button><button id="play">暂停</button><button id="next" title="右方向键">下帧</button>
+</div>
+<div id="steps"></div><div id="clock"></div>
+</div>
+<div class="card"><p id="cue"></p><p id="text"></p><p id="trigger"></p></div>
+<div class="links" id="sourceLinks"><strong>原稿</strong><a id="frontSmall" target="_blank">弹珠人 PNG</a><a id="aseSmall" download>弹珠人分层稿</a><a id="frontLarge" target="_blank">细绘版 PNG</a><a id="aseLarge" download>细绘版分层稿</a><a id="wiki" target="_blank" rel="noreferrer">PRTS 技能来源</a></div>
+<div class="links" id="actionLinks"><strong>动作</strong><a id="portrait" target="_blank">释放立绘</a><a id="sheet" target="_blank">当前图集</a><a id="json" target="_blank">帧序与锚点</a><a id="body" download>人物分层稿</a><a id="fx" download>特效分层稿</a></div>
+<small id="tips">为便于对照，所选动作会重复播放。金色下划线标记事件帧。左右键逐帧查看，空格键播放或暂停。分层预览中，未使用该层的帧为透明。</small>
+</article>
+</main>
+<script src="index.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id), stage=$('stage'),ctx=stage.getContext('2d')
+const roster=window.ART,hasMotion=o=>Boolean(o.sets?.large?.length&&o.sets?.small?.length)
+const animated=roster.filter(hasMotion)
+let onlyAnimated=animated.length>0,preferSources=false,visible=[]
+let op,clips,clip,pos=0,elapsed=0,last=0,playing=true,atlas=null,box
+const labels={release:'出手',heal:'治疗',barrier:'首次部署护盾',land:'落地',anchor:'定点旋转',burn:'灼烧',eruption:'喷发',support:'支援'}
+function names(i){return (clip.events||[]).filter(e=>e.frame===i).map(e=>(labels[e.event]||e.event)+(e.order?' '+e.order:'')+' · '+e.ms+' ms').join(' / ')}
+function paint(){
+ if(!clip||$('motion').hidden)return
+ ctx.clearRect(0,0,672,576)
+ if(atlas&&atlas.complete&&atlas.naturalWidth){
+  const [w,h,solo]=box,n=clip.start+pos
+  const [l,t,bw,bh]=solo?[0,0,w,h]:(clip.view||[0,0,w,h])
+  const s=solo?Math.floor(500/h):Math.min(618/bw,502/bh,clip.move==='field'?618/w:clip.back||$('view').value==='small'?15:7.5)
+  ctx.imageSmoothingEnabled=false
+  const cols=clip.move==='field'?4:8
+  ctx.drawImage(atlas,n%cols*w,Math.floor(n/cols)*h,w,h,Math.round(336-(l+bw/2)*s),Math.round(288-(t+bh/2)*s),Math.round(w*s),Math.round(h*s))
+ }
+ for(const [i,b] of Array.from($('steps').children).entries())b.setAttribute('aria-current',String(pos===i))
+ $('clock').textContent='第 '+(pos+1)+' / '+clip.count+' 帧　·　'+clip.ms[pos]+' ms　/　整段 '+clip.ms.reduce((a,b)=>a+b,0)+' ms　'+names(pos)
+}
+function toggle(yes){playing=yes;$('play').textContent=yes?'暂停':'播放';last=performance.now()}
+function seek(i){pos=(i+clip.count)%clip.count;elapsed=0;toggle(false);paint()}
+function tick(now){
+ if(playing&&clip&&!$('motion').hidden&&atlas&&atlas.complete&&atlas.naturalWidth){
+  elapsed+=Math.max(0,Math.min(now-last,100))*Number($('speed').value)
+  if(elapsed>=clip.ms[pos]){
+   while(elapsed>=clip.ms[pos]){elapsed-=clip.ms[pos];pos=(pos+1)%clip.count}
+   paint()
+  }
+ }
+ last=now;requestAnimationFrame(tick)
+}
+function apply(reset){
+ const v=$('view').value,s=v==='large'?2:1,base=op.dir+'/'+(s===1?'small':'large'),layer=$('layer').value
+ clip=clips.find(a=>a.move===$('move').value)
+ if(reset||pos>=clip.count){pos=0;elapsed=0}
+ $('title').textContent=clip.title+' · '+(clip.loop?'循环段':'单次段')
+ const field=clip.move==='field'
+ $('layer').disabled=field
+ const solo=!field&&['','_gear','_shadow'].includes(layer)
+ box=field?[80*s,32*s,false]:solo?[32*s-1,32*s,true]:[112*s,96*s,false]
+ $('dim').textContent=box[0]+' × '+box[1]
+ $('steps').replaceChildren(...clip.ms.map((ms,i)=>{
+  const b=document.createElement('button');b.textContent=String(i+1).padStart(2,'0')
+  if(names(i))b.dataset.event=names(i)
+  b.title=ms+' ms  '+names(i);b.onclick=()=>seek(i);return b
+ }))
+ $('body').href=base+'.aseprite';$('fx').href=base+(field?'_field':'_fx')+'.aseprite';$('json').href=base+'.json'
+ const url=base+(field?'_field':layer)+'.png';$('sheet').href=url
+ if(!atlas||atlas.getAttribute('src')!==url){
+  const next=new Image();atlas=next
+  next.onload=()=>{if(atlas===next)paint()}
+  next.onerror=()=>{if(atlas===next)$('clock').textContent='未找到图集，请保留角色文件夹和预览页的相对位置。'}
+  next.src=url
+ }
+ paint();last=performance.now()
+}
+function populate(reset){
+ const prev=$('move').value||'skill',v=$('view').value
+ clips=op.sets[v==='large'?'large':'small'].filter(t=>t.back===(v==='back'))
+ const field=op.fields?.[v==='large'?'large':'small']
+ if(field)clips.push({move:'field',title:'五格火带',count:field.ms.length,start:0,view:[0,0,...field.frameSize],ms:field.ms,loop:true,events:[]})
+ $('move').replaceChildren(...clips.map(t=>new Option(t.title,t.move)))
+ $('move').value=clips.some(c=>c.move===prev)?prev:clips.some(c=>c.move==='skill')?'skill':clips[0].move
+ apply(reset)
+}
+function showMode(){
+ const action=hasMotion(op)&&!preferSources
+ $('motion').hidden=$('tips').hidden=!action
+ $('actionLinks').hidden=$('originals').hidden=!hasMotion(op)
+ $('sources').hidden=action
+ $('originals').textContent=action?'查看正面稿':'查看动作'
+ $('originals').setAttribute('aria-pressed',String(!action))
+ if(action){last=performance.now();paint()}
+}
+function selectOp(o){
+ op=o
+ for(const b of $('list').children)b.setAttribute('aria-current',String(b.dataset.op===op.id))
+ const base=op.dir+'/'
+ $('name').textContent=op.name
+ $('role').textContent=[op.stars+'星',op.role,op.branch,op.number!=null?'图鉴 '+op.number:''].filter(Boolean).join('  /  ')
+ $('skill').textContent=op.sourceSkill||op.skill||''
+ $('directory').href=base
+ $('directory').textContent=op.dir+'/'
+ $('directory').title='打开角色文件夹'
+ for(const size of ['Small','Large']){
+  const src=base+'front_'+size.toLowerCase()
+  $('original'+size).alt=op.name+(size==='Small'?' · 弹珠人原稿':' · 细绘版原稿')
+  $('zoom'+size).href=$('front'+size).href=$('original'+size).src=src+'.png'
+  $('ase'+size).href=src+'.aseprite'
+ }
+ $('wiki').hidden=!op.skillPage
+ if(op.skillPage)$('wiki').href=op.skillPage
+ else $('wiki').removeAttribute('href')
+ $('cue').textContent=op.cue||''
+ $('text').textContent=op.effect||op.basic||''
+ $('trigger').textContent=[op.mode,op.recovery,op.window].filter(Boolean).join('　/　')
+ if(hasMotion(op)){
+  $('art').alt=op.name+' · '+(op.skill||'')+' 释放立绘'
+  $('portrait').href=$('open').href=$('zoom').href=$('art').src=base+'cutin.png'
+  populate(true)
+ }else{
+  atlas=null;clip=null;pos=0;elapsed=0
+  $('art').removeAttribute('src')
+  for(const id of ['open','zoom','portrait','sheet','body','fx','json'])$(id).removeAttribute('href')
+ }
+ showMode()
+ if(location.hash!=='#'+o.id)history.replaceState(null,'','#'+o.id)
+}
+function matches(o,query){
+ const number='零一二三四五六'.indexOf(o.stars)
+ const hay=[o.name,o.id,o.dir,o.role,o.branch,o.sourceSkill,o.skill,o.stars+'星',number+'星',o.number==null?'':'图鉴'+o.number,o.borrowed?'借用':'',o.english].filter(Boolean).join(' ').toLowerCase()
+ return query.every(q=>hay.includes(q))
+}
+function reveal(){
+ const b=$('list').querySelector('[aria-current=true]')
+ if(!b)return
+ const list=$('list')
+ const r=b.getBoundingClientRect(),bounds=list.getBoundingClientRect()
+ if(r.top<bounds.top||r.bottom>bounds.bottom)list.scrollTop+=(r.top+r.bottom-bounds.top-bounds.bottom)/2
+ if(r.left<bounds.left||r.right>bounds.right)list.scrollLeft+=(r.left+r.right-bounds.left-bounds.right)/2
+}
+function filter(){
+ const query=$('find').value.trim().toLowerCase().split(/\s+/).filter(Boolean)
+ const pool=onlyAnimated?animated:roster
+ visible=query.length?pool.filter(o=>matches(o,query)):pool
+ $('animated').setAttribute('aria-pressed',String(onlyAnimated))
+ $('all').setAttribute('aria-pressed',String(!onlyAnimated))
+ $('filterStatus').textContent=query.length?'找到 '+visible.length+' 人':'按干员编号或名称查找'
+ $('noMatch').hidden=!!visible.length
+ $('searchAll').hidden=!!visible.length||!onlyAnimated||!roster.some(o=>matches(o,query))
+ $('list').replaceChildren(...visible.map(o=>{
+  const b=document.createElement('button'),p=document.createElement('img'),a=document.createElement('b'),k=document.createElement('small')
+  b.dataset.op=o.id;b.setAttribute('aria-current',String(op===o))
+  p.alt='';p.width=31;p.height=32;p.loading='lazy';p.src=o.dir+'/front_large.png'
+  a.textContent=o.name
+  k.textContent=o.stars+'星  /  '+o.role+(!onlyAnimated&&hasMotion(o)?' · 动作':'')
+  if(!onlyAnimated&&hasMotion(o))k.className='marked'
+  b.title=o.name+' · '+o.id
+  a.append(k);b.append(p,a);b.onclick=()=>{selectOp(o);reveal()};return b
+ }))
+ if(visible.length&&!visible.includes(op))selectOp(visible[0])
+ if(visible.length)reveal()
+}
+function scope(actionOnly){
+ onlyAnimated=actionOnly
+ if(actionOnly)preferSources=false
+ filter()
+ if(op)showMode()
+}
+$('originals').onclick=()=>{preferSources=!preferSources;showMode()}
+$('all').onclick=$('searchAll').onclick=()=>scope(false)
+$('animated').onclick=()=>scope(true)
+$('find').oninput=filter
+$('find').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&visible.length){selectOp(visible[0]);reveal()}}
+$('view').onchange=()=>populate(false);$('move').onchange=()=>apply(true);$('layer').onchange=()=>apply(false)
+$('prev').onclick=()=>seek(pos-1);$('next').onclick=()=>seek(pos+1);$('play').onclick=()=>toggle(!playing)
+document.addEventListener('keydown',e=>{
+ if(!clip||$('motion').hidden||e.target.matches('input,select')||e.altKey||e.ctrlKey||e.metaKey)return
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();seek(pos+(e.key==='ArrowRight'?1:-1))}
+ if(e.code==='Space'&&!e.target.matches('button,a')){e.preventDefault();toggle(!playing)}
+})
+$('total').textContent=roster.length+' 份正面稿　/　'+animated.length+' 套动作'
+$('all').textContent='全部 '+roster.length
+$('animated').textContent='有动作 '+animated.length
+function loadSelection(){
+ const chosen=roster.find(o=>o.id===location.hash.slice(1))||animated.find(o=>o.name==='德克萨斯')||animated[0]||roster[0]
+ onlyAnimated=hasMotion(chosen);preferSources=false;$('find').value=''
+ selectOp(chosen);filter()
+}
+window.addEventListener('hashchange',loadSelection)
+loadSelection()
+requestAnimationFrame(tick)
+</script>
+</body></html>

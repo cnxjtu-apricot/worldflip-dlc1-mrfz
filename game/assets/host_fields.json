@@ -1,0 +1,1092 @@
+{
+  "tree_forest": {
+    "name": "世界树森林",
+    "dial_scale": [
+      3.938650306748466,
+      3.8597285067873304
+    ],
+    "enemies": {
+      "crawler": {
+        "id": "slango",
+        "asset": "slango_green_e155e653",
+        "name": "波露",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "wind",
+        "move": "projectile",
+        "action": "dart",
+        "windup": 0.65,
+        "cooldown": 1.6,
+        "attack": 10,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "thrower": {
+        "id": "spirit",
+        "asset": "spirit_green_2d6d97ce",
+        "name": "精灵",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "wind",
+        "move": "orb",
+        "action": "orb",
+        "windup": 1.0,
+        "cooldown": 2.0,
+        "attack": 16,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "runner": {
+        "id": "fox",
+        "asset": "fox_26bef7ae",
+        "name": "镰鼬",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "wind",
+        "move": "charge",
+        "action": "lunge",
+        "windup": 0.8,
+        "cooldown": 1.5,
+        "attack": 14,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "heavy": {
+        "id": "owl_single",
+        "asset": "owl_wind_5cb9f098",
+        "name": "森林猫头鹰",
+        "radius": 31,
+        "rank": "elite",
+        "hp": 3800,
+        "element": "wind",
+        "move": "wind",
+        "action": "side_wind",
+        "windup": 1.3,
+        "cooldown": 1.8,
+        "attack": 10,
+        "animations": {
+          "ready": "wind_left_ready",
+          "charge": "neutral",
+          "active": "wind_left",
+          "recovery": "wind_end"
+        }
+      },
+      "boss": {
+        "id": "lich_wind_single",
+        "asset": "lich_wind_cd9dc722",
+        "name": "不死王瑞西塔尔",
+        "radius": 43,
+        "rank": "boss",
+        "hp": 8500,
+        "element": "wind",
+        "move": "orb",
+        "action": "deathball_telegraph_interrupt",
+        "windup": 0.95,
+        "cooldown": 0.4,
+        "attack": 28,
+        "animations": {
+          "ready": "shot_ready",
+          "charge": "shot_charge",
+          "active": "shot",
+          "recovery": "target_end"
+        }
+      }
+    }
+  },
+  "sand_sand03": {
+    "name": "沙漠绿洲",
+    "dial_scale": [
+      4.037735849056604,
+      3.8251121076233185
+    ],
+    "enemies": {
+      "crawler": {
+        "id": "cobra",
+        "asset": "cobra_3e2a1c5f",
+        "name": "沙漠蛇",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "fire",
+        "move": "fan",
+        "action": "fan",
+        "windup": 0.85,
+        "cooldown": 2.0,
+        "attack": 10,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "thrower": {
+        "id": "haniwa",
+        "asset": "haniwa_c880577e",
+        "name": "土俑",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "fire",
+        "move": "orb",
+        "action": "orb",
+        "windup": 1.0,
+        "cooldown": 2.0,
+        "attack": 16,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "runner": {
+        "id": "cyclops",
+        "asset": "cyclops_37e9fda4",
+        "name": "独眼巨人",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "fire",
+        "move": "sweep",
+        "action": "arc",
+        "windup": 0.85,
+        "cooldown": 1.8,
+        "attack": 13,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "heavy": {
+        "id": "guardian_totem_single",
+        "asset": "guardian_totem_fire_c4f613af",
+        "name": "废墟守卫",
+        "radius": 31,
+        "rank": "elite",
+        "hp": 3800,
+        "element": "fire",
+        "move": "beam",
+        "action": "totem_cannon",
+        "windup": 1.5,
+        "cooldown": 2.1,
+        "attack": 22,
+        "animations": {
+          "ready": "laser_start",
+          "charge": "laser_charge",
+          "active": "laser_attack",
+          "recovery": "laser_end"
+        }
+      },
+      "boss": {
+        "id": "guardian_golem_fire_single",
+        "asset": "guardian_golem_fire_7b08a869",
+        "name": "废墟魔像",
+        "radius": 43,
+        "rank": "boss",
+        "hp": 8500,
+        "element": "fire",
+        "move": "charge",
+        "action": "assault_charge",
+        "windup": 0.65,
+        "cooldown": 0.42,
+        "attack": 20,
+        "animations": {
+          "ready": "punch_ready",
+          "charge": "punch_charge",
+          "active": "punch_move",
+          "recovery": "punch"
+        }
+      }
+    }
+  },
+  "sea_ship": {
+    "name": "远洋航船",
+    "dial_scale": [
+      3.9146341463414633,
+      3.6767241379310347
+    ],
+    "enemies": {
+      "crawler": {
+        "id": "clione",
+        "asset": "clione_6e6dca7f",
+        "name": "海天使",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "water",
+        "move": "orb",
+        "action": "orb",
+        "windup": 1.0,
+        "cooldown": 2.0,
+        "attack": 16,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "thrower": {
+        "id": "oct_helm",
+        "asset": "oct_helm_26e6f0ee",
+        "name": "盔甲章鱼",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "water",
+        "move": "fan",
+        "action": "fan",
+        "windup": 0.85,
+        "cooldown": 2.0,
+        "attack": 10,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "runner": {
+        "id": "pirates_enemy",
+        "asset": "pirates_enemy_0f8d6941",
+        "name": "海盗",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "water",
+        "move": "charge",
+        "action": "lunge",
+        "windup": 0.8,
+        "cooldown": 1.5,
+        "attack": 14,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "heavy": {
+        "id": "pirates_enemy_captain",
+        "asset": "pirates_enemy_captain_46284ccf",
+        "name": "海盗船长",
+        "radius": 31,
+        "rank": "elite",
+        "hp": 3800,
+        "element": "water",
+        "move": "sweep",
+        "action": "blade_sweep",
+        "windup": 1.0,
+        "cooldown": 1.8,
+        "attack": 23,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "boss": {
+        "id": "arch_evil_single",
+        "asset": "arch_evil_dark_8f5e06fd",
+        "name": "诅咒弧魔艾基尔",
+        "radius": 43,
+        "rank": "boss",
+        "hp": 8500,
+        "element": "water",
+        "move": "mine",
+        "action": "arch_evil_arched_mines",
+        "windup": 0.65,
+        "cooldown": 0.35,
+        "attack": 24,
+        "animations": {
+          "ready": "target_start",
+          "charge": "target_charge",
+          "active": "target_attack",
+          "recovery": "neutral"
+        }
+      }
+    }
+  },
+  "beast_dog_fort": {
+    "name": "兽族要塞",
+    "dial_scale": [
+      3.938650306748466,
+      4.32994923857868
+    ],
+    "enemies": {
+      "crawler": {
+        "id": "dog_tribe",
+        "asset": "dog_tribe_605a59cc",
+        "name": "犬族战士",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "wind",
+        "move": "charge",
+        "action": "lunge",
+        "windup": 0.8,
+        "cooldown": 1.5,
+        "attack": 14,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "thrower": {
+        "id": "dog_soldier",
+        "asset": "dog_soldier_5e739f7f",
+        "name": "犬族士兵",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "wind",
+        "move": "sweep",
+        "action": "arc",
+        "windup": 0.85,
+        "cooldown": 1.8,
+        "attack": 13,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "runner": {
+        "id": "wolf_soldier",
+        "asset": "wolf_soldier_71674b2f",
+        "name": "狼族士兵",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "wind",
+        "move": "fan",
+        "action": "fan",
+        "windup": 0.85,
+        "cooldown": 2.0,
+        "attack": 10,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "heavy": {
+        "id": "boar_rider_single",
+        "asset": "boar_rider_wind_5249df0c",
+        "name": "獠牙骑士",
+        "radius": 31,
+        "rank": "elite",
+        "hp": 3800,
+        "element": "wind",
+        "move": "charge",
+        "action": "boar_charge",
+        "windup": 1.5,
+        "cooldown": 2.3,
+        "attack": 25,
+        "animations": {
+          "ready": "tackle_ready",
+          "charge": "tackle_charge",
+          "active": "tackle",
+          "recovery": "tackle_end"
+        }
+      },
+      "boss": {
+        "id": "white_tiger_ghost_thunder_single",
+        "asset": "white_tiger_ghost_thunder_a03c465c",
+        "name": "白虎",
+        "radius": 43,
+        "rank": "boss",
+        "hp": 8500,
+        "element": "wind",
+        "move": "sweep",
+        "action": "lament_swipe",
+        "windup": 0.76,
+        "cooldown": 0.43,
+        "attack": 18,
+        "animations": {
+          "ready": "slash_small_setup",
+          "charge": "slash_small_charge",
+          "active": "sideslash_shot",
+          "recovery": "neutral"
+        }
+      }
+    }
+  },
+  "mecha_old_town": {
+    "name": "机人旧城区",
+    "dial_scale": [
+      4.397260273972603,
+      4.023584905660377
+    ],
+    "enemies": {
+      "crawler": {
+        "id": "bug1",
+        "asset": "bug1_light_ae59948d",
+        "name": "机虫Ⅰ",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "light",
+        "move": "projectile",
+        "action": "dart",
+        "windup": 0.65,
+        "cooldown": 1.6,
+        "attack": 10,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "thrower": {
+        "id": "bug2",
+        "asset": "bug2_light_1ee48adf",
+        "name": "机虫Ⅱ",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "light",
+        "move": "fan",
+        "action": "fan",
+        "windup": 0.85,
+        "cooldown": 2.0,
+        "attack": 10,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "runner": {
+        "id": "security_robot",
+        "asset": "security_robot_96e0f66a",
+        "name": "警卫机器人",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "light",
+        "move": "orb",
+        "action": "orb",
+        "windup": 1.0,
+        "cooldown": 2.0,
+        "attack": 16,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "heavy": {
+        "id": "security_armour_single",
+        "asset": "security_armor_light_5e378cfa",
+        "name": "Sec-5200",
+        "radius": 31,
+        "rank": "elite",
+        "hp": 3800,
+        "element": "light",
+        "move": "gravity",
+        "action": "gravity_device",
+        "windup": 1.2,
+        "cooldown": 2.1,
+        "attack": 14,
+        "animations": {
+          "ready": "bit_ready",
+          "charge": "bit_charge",
+          "active": "bit_fire1",
+          "recovery": "bit_fire_end"
+        }
+      },
+      "boss": {
+        "id": "administrator_light_single",
+        "asset": "administrator_light_c1121165",
+        "name": "管理者",
+        "radius": 43,
+        "rank": "boss",
+        "hp": 8500,
+        "element": "light",
+        "move": "fan",
+        "action": "admin_gatling_burst",
+        "windup": 0.67,
+        "cooldown": 0.37,
+        "attack": 16,
+        "animations": {
+          "ready": "funnel_gatling_start",
+          "charge": "funnel_gatling_set",
+          "active": "funnel_gatling_set",
+          "recovery": "neutral"
+        }
+      }
+    }
+  },
+  "japan_shrine": {
+    "name": "大和神社",
+    "dial_scale": [
+      4.1688311688311686,
+      4.712707182320442
+    ],
+    "enemies": {
+      "crawler": {
+        "id": "low_level_ghost",
+        "asset": "low_level_ghost_4b88087f",
+        "name": "低阶幽灵",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "dark",
+        "move": "orb",
+        "action": "orb",
+        "windup": 1.0,
+        "cooldown": 2.0,
+        "attack": 16,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "thrower": {
+        "id": "ghost_girl",
+        "asset": "ghost_girl_86734e47",
+        "name": "幽灵少女",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "dark",
+        "move": "fan",
+        "action": "fan",
+        "windup": 0.85,
+        "cooldown": 2.0,
+        "attack": 10,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "runner": {
+        "id": "genin",
+        "asset": "genin_470ae29b",
+        "name": "下忍",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "dark",
+        "move": "projectile",
+        "action": "dart",
+        "windup": 0.65,
+        "cooldown": 1.6,
+        "attack": 10,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "heavy": {
+        "id": "ghost_fox_single",
+        "asset": "ghost_fox_dark_cb0e59a9",
+        "name": "妖狐",
+        "radius": 31,
+        "rank": "elite",
+        "hp": 3800,
+        "element": "dark",
+        "move": "summon",
+        "action": "fox_fire_minions",
+        "windup": 1.5,
+        "cooldown": 2.2,
+        "attack": 16,
+        "animations": {
+          "ready": "funnel_start",
+          "charge": "funnel_charge",
+          "active": "funnel_shot",
+          "recovery": "neutral"
+        }
+      },
+      "boss": {
+        "id": "arch_evil_tripple_single_a",
+        "asset": "arch_evil_dark_8f5e06fd",
+        "name": "三联艾基尔",
+        "radius": 30,
+        "rank": "boss",
+        "hp": 3400,
+        "element": "dark",
+        "move": "mine",
+        "action": "dark_thunder",
+        "windup": 0.74,
+        "cooldown": 0.63,
+        "attack": 17,
+        "animations": {
+          "ready": "target_start",
+          "charge": "target_charge",
+          "active": "target_attack",
+          "recovery": "neutral"
+        }
+      }
+    }
+  },
+  "snow_plain": {
+    "name": "雪境原野",
+    "dial_scale": [
+      3.987577639751553,
+      3.8597285067873304
+    ],
+    "enemies": {
+      "crawler": {
+        "id": "enemy_snowbat",
+        "asset": "enemy_snowbat_f320ef1d",
+        "name": "雪蝙蝠",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "water",
+        "move": "charge",
+        "action": "lunge",
+        "windup": 0.8,
+        "cooldown": 1.5,
+        "attack": 14,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "thrower": {
+        "id": "enemy_snowspirit",
+        "asset": "enemy_snowspirit_33131bda",
+        "name": "雪精灵",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "water",
+        "move": "orb",
+        "action": "orb",
+        "windup": 1.0,
+        "cooldown": 2.0,
+        "attack": 16,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "runner": {
+        "id": "enemy_snowwisp",
+        "asset": "enemy_snowwisp_e070b3f4",
+        "name": "雪灵火",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "water",
+        "move": "fan",
+        "action": "fan",
+        "windup": 0.85,
+        "cooldown": 2.0,
+        "attack": 10,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "heavy": {
+        "id": "enemy_snowgiant",
+        "asset": "boss_enemy_snowgiant_4a4b2158",
+        "name": "雪巨人首领",
+        "radius": 31,
+        "rank": "elite",
+        "hp": 3800,
+        "element": "water",
+        "move": "sweep",
+        "action": "swing",
+        "windup": 1.3,
+        "cooldown": 2.0,
+        "attack": 23,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "boss": {
+        "id": "maou2",
+        "asset": "maou2_fe77e027",
+        "name": "魔王（第七章形态）",
+        "radius": 43,
+        "rank": "boss",
+        "hp": 8500,
+        "element": "water",
+        "move": "ring",
+        "action": "curse_wave",
+        "windup": 0.74,
+        "cooldown": 0.6,
+        "attack": 20,
+        "animations": {
+          "ready": "shot_start3",
+          "charge": "shot_charge3",
+          "active": "shot_attack3",
+          "recovery": "neutral"
+        }
+      }
+    }
+  },
+  "hell_valley": {
+    "name": "魔界深谷",
+    "dial_scale": [
+      4.0125,
+      4.442708333333333
+    ],
+    "enemies": {
+      "crawler": {
+        "id": "enemy_devil_rascal",
+        "asset": "enemy_devil_rascal_52a363df",
+        "name": "魔族小鬼",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "dark",
+        "move": "projectile",
+        "action": "dart",
+        "windup": 0.65,
+        "cooldown": 1.6,
+        "attack": 10,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "thrower": {
+        "id": "enemy_devil_soldier",
+        "asset": "enemy_devil_soldier_f7901c94",
+        "name": "魔族士兵",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "dark",
+        "move": "sweep",
+        "action": "arc",
+        "windup": 0.85,
+        "cooldown": 1.8,
+        "attack": 13,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "runner": {
+        "id": "enemy_demonspider",
+        "asset": "enemy_demonspider_0c8135fa",
+        "name": "魔蛛",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "dark",
+        "move": "mine",
+        "action": "slow_bomb",
+        "windup": 1.1,
+        "cooldown": 1.4,
+        "attack": 15,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "heavy": {
+        "id": "guardian_totem_another",
+        "asset": "guardian_totem_another_292a4894",
+        "name": "诅咒图腾",
+        "radius": 31,
+        "rank": "elite",
+        "hp": 3800,
+        "element": "dark",
+        "move": "ring",
+        "action": "evil_rings",
+        "windup": 1.7,
+        "cooldown": 2.0,
+        "attack": 22,
+        "animations": {
+          "ready": "shot_start1",
+          "charge": "shot_charge1",
+          "active": "shot_attack1",
+          "recovery": "neutral"
+        }
+      },
+      "boss": {
+        "id": "maou_org",
+        "asset": "maou_org_e61b4d5d",
+        "name": "丑王奥格",
+        "radius": 43,
+        "rank": "boss",
+        "hp": 8500,
+        "element": "dark",
+        "move": "fan",
+        "action": "curse_bullets",
+        "windup": 0.63,
+        "cooldown": 0.42,
+        "attack": 10,
+        "animations": {
+          "ready": "shot4_start",
+          "charge": "shot4_charge",
+          "active": "shot4_attack",
+          "recovery": "shot4_end"
+        }
+      }
+    }
+  },
+  "cyber_punk_highway": {
+    "name": "夸利亚高速路",
+    "dial_scale": [
+      4.585714285714285,
+      3.9308755760368665
+    ],
+    "enemies": {
+      "crawler": {
+        "id": "runaway_drone_a",
+        "asset": "runaway_drone_a_1a0efa8c",
+        "name": "索敌无人机",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "thunder",
+        "move": "projectile",
+        "action": "dart",
+        "windup": 0.65,
+        "cooldown": 1.6,
+        "attack": 10,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "thrower": {
+        "id": "runaway_drone_b",
+        "asset": "runaway_drone_b_43c48e03",
+        "name": "驱逐无人机",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "thunder",
+        "move": "fan",
+        "action": "fan",
+        "windup": 0.85,
+        "cooldown": 2.0,
+        "attack": 10,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "runner": {
+        "id": "cyberpunk_soldier",
+        "asset": "cyberpunk_soldier_5be11fc5",
+        "name": "DAN警卫兵",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "thunder",
+        "move": "orb",
+        "action": "orb",
+        "windup": 1.0,
+        "cooldown": 2.0,
+        "attack": 16,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "heavy": {
+        "id": "cyberpunk_soldier_e",
+        "asset": "cyberpunk_soldier_e_db460bc4",
+        "name": "精英DAN警卫",
+        "radius": 31,
+        "rank": "elite",
+        "hp": 3800,
+        "element": "thunder",
+        "move": "wave",
+        "action": "command_wave",
+        "windup": 1.5,
+        "cooldown": 2.0,
+        "attack": 21,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "boss": {
+        "id": "hero_big_boss",
+        "asset": "hero_big_boss_9282462d",
+        "name": "统领AI",
+        "radius": 43,
+        "rank": "boss",
+        "hp": 8500,
+        "element": "thunder",
+        "move": "fan",
+        "action": "rapid_cannon",
+        "windup": 0.62,
+        "cooldown": 0.4,
+        "attack": 14,
+        "animations": {
+          "ready": "shot1_no_start",
+          "charge": "shot1_no_charge",
+          "active": "shot1_no_fire_loop",
+          "recovery": "shot1_no_end"
+        }
+      }
+    }
+  },
+  "shibuya_street": {
+    "name": "涩谷街头",
+    "dial_scale": [
+      4.115384615384615,
+      4.635869565217392
+    ],
+    "enemies": {
+      "crawler": {
+        "id": "shadow_snake",
+        "asset": "shadow_snake_74f1d80b",
+        "name": "影蛇",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "dark",
+        "move": "charge",
+        "action": "lunge",
+        "windup": 0.8,
+        "cooldown": 1.5,
+        "attack": 14,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "thrower": {
+        "id": "abyss_beast1",
+        "asset": "abyss_beast1_dark_95584d69",
+        "name": "深渊兽Ⅰ",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "dark",
+        "move": "sweep",
+        "action": "arc",
+        "windup": 0.85,
+        "cooldown": 1.8,
+        "attack": 13,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "runner": {
+        "id": "abyss_beast2",
+        "asset": "abyss_beast2_dark_acfa1380",
+        "name": "深渊兽Ⅱ",
+        "radius": 17,
+        "rank": "normal",
+        "hp": 380,
+        "element": "dark",
+        "move": "fan",
+        "action": "fan",
+        "windup": 0.85,
+        "cooldown": 2.0,
+        "attack": 10,
+        "animations": {
+          "ready": "attack_initial",
+          "charge": "attack_charge",
+          "active": "attack_action",
+          "recovery": "neutral"
+        }
+      },
+      "heavy": {
+        "id": "benzaiten",
+        "asset": "benzaiten_50748346",
+        "name": "形似弁天的魔物",
+        "radius": 31,
+        "rank": "elite",
+        "hp": 3800,
+        "element": "dark",
+        "move": "bubbles",
+        "action": "bubble_projectiles",
+        "windup": 1.2,
+        "cooldown": 2.0,
+        "attack": 19,
+        "animations": {
+          "ready": "shot1_start",
+          "charge": "shot1_charge",
+          "active": "shot1_fire_start",
+          "recovery": "shot1_fire_end"
+        }
+      },
+      "boss": {
+        "id": "eye_dragon_boss",
+        "asset": "eye_dragon_boss_916e24af",
+        "name": "始龙之眼",
+        "radius": 43,
+        "rank": "boss",
+        "hp": 8500,
+        "element": "dark",
+        "move": "orbit",
+        "action": "fire_origin",
+        "windup": 1.04,
+        "cooldown": 0.55,
+        "attack": 7,
+        "animations": {
+          "ready": "skill3_start",
+          "charge": "skill3_charge",
+          "active": "skill3_fire_start",
+          "recovery": "skill3_end"
+        }
+      }
+    }
+  }
+}

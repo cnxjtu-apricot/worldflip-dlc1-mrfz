@@ -1,0 +1,156 @@
+[
+  {
+    "n": "battle/effect/skill_general/decoration/charge/charge_yellow/.gen/charge_yellow/a",
+    "w": 72,
+    "h": 70,
+    "x": 1,
+    "y": 76,
+    "fx": 0,
+    "fy": 0,
+    "fw": 80,
+    "fh": 80
+  },
+  {
+    "n": "battle/effect/skill_general/decoration/charge/charge_yellow/.gen/charge_yellow/b",
+    "w": 72,
+    "h": 73,
+    "x": 1,
+    "y": 1,
+    "fx": 0,
+    "fy": 0,
+    "fw": 80,
+    "fh": 80
+  },
+  {
+    "n": "battle/effect/skill_general/decoration/strengthen/strengthen_yellow/.gen/strengthen_yellow/a",
+    "w": 21,
+    "h": 10,
+    "x": 1,
+    "y": 1,
+    "r": true,
+    "fx": 0,
+    "fy": -12,
+    "fw": 45,
+    "fh": 45
+  },
+  {
+    "n": "battle/effect/skill_general/decoration/strengthen/strengthen_yellow/.gen/strengthen_yellow/b",
+    "w": 45,
+    "h": 42,
+    "x": 1,
+    "y": 42,
+    "r": true
+  },
+  {
+    "n": "battle/effect/skill_general/decoration/strengthen/strengthen_yellow/.gen/strengthen_yellow/c",
+    "w": 43,
+    "h": 27,
+    "x": 1,
+    "y": 13,
+    "r": true,
+    "fx": 0,
+    "fy": -1,
+    "fw": 45,
+    "fh": 45
+  },
+  {
+    "h": 4,
+    "n": "battle/effect/hit/heal/heal/.gen/heal/a",
+    "w": 4,
+    "x": 86,
+    "y": 102
+  },
+  {
+    "h": 4,
+    "n": "battle/effect/hit/heal/heal/.gen/heal/b",
+    "w": 4,
+    "x": 92,
+    "y": 102
+  },
+  {
+    "fh": 100,
+    "fw": 100,
+    "fx": -1,
+    "fy": -1,
+    "h": 99,
+    "n": "battle/effect/hit/heal/heal/.gen/heal/c",
+    "w": 99,
+    "x": 1,
+    "y": 1
+  },
+  {
+    "fh": 73,
+    "fw": 73,
+    "fx": -1,
+    "fy": -1,
+    "h": 72,
+    "n": "battle/effect/hit/heal/heal/.gen/heal/d",
+    "w": 72,
+    "x": 1,
+    "y": 102
+  },
+  {
+    "h": 4,
+    "n": "battle/effect/hit/heal/heal/.gen/heal/e",
+    "w": 4,
+    "x": 75,
+    "y": 107
+  },
+  {
+    "h": 3,
+    "n": "battle/effect/hit/heal/heal/.gen/heal/f",
+    "r": true,
+    "w": 9,
+    "x": 75,
+    "y": 102
+  },
+  {
+    "h": 40,
+    "n": "battle/effect/hit/condition/enhancing_regeneration/.gen/enhancing_regeneration/a",
+    "w": 40,
+    "x": 52,
+    "y": 1
+  },
+  {
+    "h": 30,
+    "n": "battle/effect/hit/condition/enhancing_regeneration/.gen/enhancing_regeneration/b",
+    "w": 50,
+    "x": 163,
+    "y": 1
+  },
+  {
+    "fh": 40,
+    "fw": 40,
+    "fx": -1,
+    "fy": -1,
+    "h": 39,
+    "n": "battle/effect/hit/condition/enhancing_regeneration/.gen/enhancing_regeneration/c",
+    "w": 39,
+    "x": 122,
+    "y": 1
+  },
+  {
+    "fh": 50,
+    "fw": 40,
+    "fx": 0,
+    "fy": -1,
+    "h": 40,
+    "n": "battle/effect/hit/condition/enhancing_regeneration/.gen/enhancing_regeneration/d",
+    "r": true,
+    "w": 49,
+    "x": 1,
+    "y": 1
+  },
+  {
+    "fh": 50,
+    "fw": 40,
+    "fx": 0,
+    "fy": -1,
+    "h": 40,
+    "n": "battle/effect/hit/condition/enhancing_regeneration/.gen/enhancing_regeneration/e",
+    "r": true,
+    "w": 26,
+    "x": 94,
+    "y": 1
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "n": "scene/gacha_movie/.gen/amulet_get/a",
+    "w": 25,
+    "h": 25,
+    "x": 1649,
+    "y": 1344,
+    "fx": -2,
+    "fy": -2,
+    "fw": 28,
+    "fh": 28
+  },
+  {
+    "n": "scene/gacha_movie/.gen/amulet_get/b",
+    "w": 29,
+    "h": 39,
+    "x": 1484,
+    "y": 1466,
+    "fx": -1,
+    "fy": -1,
+    "fw": 30,
+    "fh": 40
+  },
+  {
+    "n": "scene/gacha_movie/.gen/amulet_get/c",
+    "w": 15,
+    "h": 40,
+    "x": 1641,
+    "y": 1464,
+    "r": true,
+    "fx": 0,
+    "fy": -2,
+    "fw": 42,
+    "fh": 18
+  },
+  {
+    "n": "scene/gacha_movie/.gen/amulet_get/d",
+    "w": 50,
+    "h": 50,
+    "x": 1092,
+    "y": 1590,
+    "fx": -1,
+    "fy": -1,
+    "fw": 52,
+    "fh": 52
+  },
+  {
+    "n": "scene/gacha_movie/.gen/amulet_get/e",
+    "w": 25,
+    "h": 26,
+    "x": 1649,
+    "y": 1316,
+    "fx": -2,
+    "fy": -1,
+    "fw": 28,
+    "fh": 28
+  },
+  {
+    "n": "scene/gacha_movie/.gen/amulet_get/f",
+    "w": 19,
+    "h": 19,
+    "x": 1329,
+    "y": 1655,
+    "fx": -2,
+    "fy": -2,
+    "fw": 22,
+    "fh": 22
+  },
+  {
+    "n": "scene/gacha_movie/.gen/amulet_get/g",
+    "w": 18,
+    "h": 18,
+    "x": 1470,
+    "y": 1056,
+    "fx": -3,
+    "fy": -3,
+    "fw": 22,
+    "fh": 22
+  },
+  {
+    "n": "scene/gacha_movie/.gen/amulet_get/h",
+    "w": 26,
+    "h": 26,
+    "x": 1326,
+    "y": 1568,
+    "fx": -1,
+    "fy": -1,
+    "fw": 28,
+    "fh": 28
+  },
+  {
+    "n": "scene/gacha_movie/.gen/amulet_get/i",
+    "w": 39,
+    "h": 29,
+    "x": 1097,
+    "y": 1642,
+    "r": true,
+    "fx": -1,
+    "fy": -1,
+    "fw": 30,
+    "fh": 40
+  },
+  {
+    "n": "scene/gacha_movie/.gen/amulet_get/j",
+    "w": 100,
+    "h": 99,
+    "x": 1166,
+    "y": 1116,
+    "r": true,
+    "fx": 0,
+    "fy": 0,
+    "fw": 100,
+    "fh": 100
+  },
+  {
+    "n": "scene/gacha_movie/.gen/amulet_get/k",
+    "w": 29,
+    "h": 39,
+    "x": 1621,
+    "y": 1506,
+    "fx": -1,
+    "fy": -1,
+    "fw": 30,
+    "fh": 40
+  },
+  {
+    "n": "scene/gacha_movie/.gen/amulet_get/l",
+    "w": 50,
+    "h": 10,
+    "x": 625,
+    "y": 999,
+    "r": true
+  }
+]

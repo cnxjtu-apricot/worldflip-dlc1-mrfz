@@ -1,0 +1,117 @@
+[
+  {
+    "file": "charge_yellow_a.png",
+    "name": "battle/effect/skill_general/decoration/charge/charge_yellow/.gen/charge_yellow/a",
+    "size": [
+      72,
+      70
+    ],
+    "pivot": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "charge_yellow_b.png",
+    "name": "battle/effect/skill_general/decoration/charge/charge_yellow/.gen/charge_yellow/b",
+    "size": [
+      72,
+      73
+    ],
+    "pivot": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "strengthen_yellow_a.png",
+    "name": "battle/effect/skill_general/decoration/strengthen/strengthen_yellow/.gen/strengthen_yellow/a",
+    "size": [
+      10,
+      21
+    ],
+    "pivot": [
+      0,
+      -12
+    ]
+  },
+  {
+    "file": "strengthen_yellow_b.png",
+    "name": "battle/effect/skill_general/decoration/strengthen/strengthen_yellow/.gen/strengthen_yellow/b",
+    "size": [
+      42,
+      45
+    ],
+    "pivot": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "strengthen_yellow_c.png",
+    "name": "battle/effect/skill_general/decoration/strengthen/strengthen_yellow/.gen/strengthen_yellow/c",
+    "size": [
+      27,
+      43
+    ],
+    "pivot": [
+      0,
+      -1
+    ]
+  },
+  {
+    "drawable": true,
+    "file": "heal_a.png",
+    "name": "battle/effect/hit/heal/heal/.gen/heal/a"
+  },
+  {
+    "drawable": true,
+    "file": "heal_b.png",
+    "name": "battle/effect/hit/heal/heal/.gen/heal/b"
+  },
+  {
+    "drawable": true,
+    "file": "heal_c.png",
+    "name": "battle/effect/hit/heal/heal/.gen/heal/c"
+  },
+  {
+    "drawable": true,
+    "file": "heal_d.png",
+    "name": "battle/effect/hit/heal/heal/.gen/heal/d"
+  },
+  {
+    "drawable": true,
+    "file": "heal_e.png",
+    "name": "battle/effect/hit/heal/heal/.gen/heal/e"
+  },
+  {
+    "drawable": true,
+    "file": "heal_f.png",
+    "name": "battle/effect/hit/heal/heal/.gen/heal/f"
+  },
+  {
+    "drawable": true,
+    "file": "enhancing_regeneration_a.png",
+    "name": "battle/effect/hit/condition/enhancing_regeneration/.gen/enhancing_regeneration/a"
+  },
+  {
+    "drawable": true,
+    "file": "enhancing_regeneration_b.png",
+    "name": "battle/effect/hit/condition/enhancing_regeneration/.gen/enhancing_regeneration/b"
+  },
+  {
+    "drawable": true,
+    "file": "enhancing_regeneration_c.png",
+    "name": "battle/effect/hit/condition/enhancing_regeneration/.gen/enhancing_regeneration/c"
+  },
+  {
+    "drawable": true,
+    "file": "enhancing_regeneration_d.png",
+    "name": "battle/effect/hit/condition/enhancing_regeneration/.gen/enhancing_regeneration/d"
+  },
+  {
+    "drawable": true,
+    "file": "enhancing_regeneration_e.png",
+    "name": "battle/effect/hit/condition/enhancing_regeneration/.gen/enhancing_regeneration/e"
+  }
+]

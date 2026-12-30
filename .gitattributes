@@ -1,0 +1,24 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.aseprite binary
+*.blend binary
+*.glb binary
+*.bin binary
+*.res binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.mp4 binary
+*.png binary
+*.webp binary
+*.jpg binary
+*.jpeg binary
+*.woff2 binary
+*.ttf binary
+*.xlsx binary
+*.zip binary
+*.pck binary
+*.webm binary
+*.table binary
+*.study binary

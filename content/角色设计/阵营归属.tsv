@@ -1,0 +1,474 @@
+编号	姓名	国家	组织	小队
+char_123_fang	芬	rhodes		reserve1
+char_240_wyvern	香草	columbia	blacksteel	
+char_192_falco	翎羽	laterano		
+char_208_melan	玫兰莎	rhodes		reserve4
+char_209_ardign	卡缇	rhodes		reserve4
+char_122_beagle	米格鲁	rhodes		reserve1
+char_124_kroos	克洛丝	rhodes		reserve1
+char_211_adnach	安德切尔	rhodes		reserve4
+char_121_lava	炎熔	rhodes		reserve1
+char_120_hibisc	芙蓉	rhodes		reserve1
+char_212_ansel	安赛尔	rhodes		reserve4
+char_210_stward	史都华德	rhodes		reserve4
+char_278_orchid	梓兰	rhodes		reserve6
+char_282_catap	空爆	rhodes		reserve6
+char_283_midn	月见夜	rhodes		reserve6
+char_281_popka	泡普卡	rhodes		reserve6
+char_284_spot	斑点	rhodes		reserve6
+char_141_nights	夜烟	victoria		
+char_109_fmout	远山	sami		
+char_235_jesica	杰西卡	columbia	blacksteel	
+char_126_shotst	流星	kazimierz		
+char_118_yuki	白雪	higashi		
+char_198_blackd	讯使	kjerag	karlan	
+char_149_scave	清道夫	rhodes	sweep	
+char_290_vigna	红豆	columbia		
+char_130_doberm	杜宾	rhodes		
+char_289_gyuki	缠丸	higashi		
+char_193_frostl	霜叶	rhodes		
+char_127_estell	艾丝黛尔	sargon		
+char_185_frncat	慕斯	victoria		
+char_237_gravel	砾	kazimierz		
+char_236_rope	暗索	lungmen		
+char_117_myrrh	末药	rhodes		
+char_187_ccheal	嘉维尔	rhodes		
+char_181_flower	调香师	rhodes		
+char_199_yak	角峰	kjerag	karlan	
+char_150_snakek	蛇屠箱	columbia		
+char_196_sunbr	古米	ursus		student
+char_110_deepcl	深海色	egir		
+char_183_skgoat	地灵	leithanien		
+char_277_sqrrel	阿消	lungmen		
+char_137_brownb	猎蜂	ursus		
+char_253_greyy	格雷伊	bolivar		
+char_298_susuro	苏苏洛	rhodes		
+char_151_myrtle	桃金娘	rhodes		
+char_260_durnar	坚雷	rhodes		
+char_190_clour	红云	siracusa		
+char_355_ethan	伊桑	rhodes		
+char_133_mm	梅	victoria		
+char_302_glaze	安比尔	laterano		
+char_385_finlpp	清流	yan		
+char_337_utage	宴	higashi		
+char_159_peacok	断罪者	minos		
+char_301_cutter	刻刀	columbia		
+char_258_podego	波登可	rhodes		
+char_328_cammou	卡达	rhodes		
+char_272_strong	孑	lungmen		
+char_366_acdrop	酸糖	columbia		
+char_271_spikes	芳汀	laterano		
+char_381_bubble	泡泡	sargon		
+char_347_jaksel	杰克	columbia		
+char_440_pinecn	松果	columbia		
+char_452_bstalk	豆苗	columbia		
+char_469_indigo	深靛	iberia		
+char_484_robrta	罗比菈塔	columbia		
+char_4004_pudd	布丁	columbia		
+char_4041_chnut	褐果	rhodes		
+char_4067_lolxh	罗小黑	yan		
+char_4062_totter	铅踝	sargon		
+char_4063_quartz	石英	columbia		
+char_491_humus	休谟斯	rhodes		
+char_4107_vrdant	维荻	victoria		
+char_4100_caper	跃跃	bolivar		
+char_4130_luton	露托	bolivar		
+char_4165_ctrail	云迹	columbia		
+char_445_wscoot	骋风	yan		
+char_4208_wintim	冬时	ursus		
+char_4051_akkord	协律	leithanien		
+char_4170_hdbell	行铃	minos		
+char_103_angel	能天使	lungmen	penguin	
+char_112_siege	推进之王	victoria	glasgow	
+char_134_ifrit	伊芙利特	columbia	rhine	
+char_180_amgoat	艾雅法拉	leithanien		
+char_291_aglina	安洁莉娜	siracusa		
+char_147_shining	闪灵			followers
+char_179_cgbird	夜莺			followers
+char_136_hsguma	星熊	lungmen	lgd	
+char_202_demkni	塞雷娅	columbia	rhine	
+char_172_svrash	银灰	kjerag	karlan	
+char_263_skadi	斯卡蒂	egir	abyssal	
+char_010_chen	陈	lungmen	lgd	
+char_340_shwaz	黑	columbia	siesta	
+char_188_helage	赫拉格	ursus		
+char_248_mgllan	麦哲伦	columbia	rhine	
+char_213_mostma	莫斯提马	laterano		
+char_017_huang	煌	rhodes	elite	
+char_225_haak	阿	lungmen		lee
+char_2014_nian	年	yan	sui	
+char_2013_cerber	刻俄柏	rhodes		
+char_222_bpipe	风笛	victoria		
+char_250_phatom	傀影	victoria		
+char_400_weedy	温蒂	rhodes		
+char_113_cqbw	W		babel	
+char_197_poca	早露	ursus		student
+char_358_lisa	铃兰	siracusa		
+char_293_thorns	棘刺	iberia		
+char_416_zumama	森蚺	sargon		
+char_350_surtr	史尔特尔	rhodes		
+char_423_blemsh	瑕光	kazimierz		
+char_311_mudrok	泥岩	rhodes		
+char_391_rosmon	迷迭香	rhodes	elite	
+char_264_f12yin	山	columbia		
+char_332_archet	空弦	laterano		
+char_362_saga	嵯峨	higashi		
+char_2015_dusk	夕	yan	sui	
+char_456_ash	灰烬			rainbow
+char_472_pasngr	异客	sargon		
+char_474_glady	歌蕾蒂娅	egir	abyssal	
+char_003_kalts	凯尔希	rhodes		
+char_1012_skadi2	浊心斯卡蒂	egir		
+char_426_billro	卡涅利安	leithanien		
+char_485_pallas	帕拉斯	minos		
+char_437_mizuki	水月	higashi		
+char_1013_chen2	假日威龙陈	rhodes		
+char_479_sleach	琴柳	victoria		
+char_430_fartth	远牙	kazimierz	pinus	
+char_420_flamtl	焰尾	kazimierz	pinus	
+char_1014_nearl2	耀骑士临光	kazimierz		
+char_206_gnosis	灵知	kjerag	karlan	
+char_322_lmlee	老鲤	lungmen		lee
+char_2023_ling	令	yan	sui	
+char_377_gdglow	澄闪	victoria		
+char_300_phenxi	菲亚梅塔	laterano		
+char_4039_horn	号角	victoria		
+char_4042_lumen	流明	iberia		
+char_4009_irene	艾丽妮	iberia		
+char_1023_ghost2	归溟幽灵鲨	egir	abyssal	
+char_4046_ebnhlz	黑键	leithanien		
+char_4048_doroth	多萝西	columbia	rhine	
+char_4055_bgsnow	鸿雪	rhodes		
+char_1026_gvial2	百炼嘉维尔	rhodes		
+char_4064_mlynar	玛恩纳	kazimierz		
+char_4072_ironmn	白铁	victoria		
+char_427_vigil	伺夜	siracusa		
+char_4065_judge	斥罪	siracusa		
+char_1028_texas2	缄默德克萨斯	lungmen	penguin	
+char_1020_reed2	焰影苇草	victoria	tara	
+char_4080_lin	林	lungmen		
+char_2024_chyue	重岳	yan	sui	
+char_4082_qiubai	仇白	yan		
+char_1029_yato2	麒麟R夜刀	rhodes		action4
+char_4087_ines	伊内丝		babel	
+char_1031_slent2	淬羽赫默	columbia	rhine	
+char_4027_heyak	霍尔海雅	columbia		
+char_249_mlyss	缪尔赛思	columbia	rhine	
+char_1032_excu2	圣约送葬人	laterano		
+char_2012_typhon	提丰	sami		
+char_1033_swire2	琳琅诗怀雅	lungmen		
+char_1016_agoat2	纯烬艾雅法拉	leithanien		
+char_1034_jesca2	涤火杰西卡	columbia	blacksteel	
+char_4088_hodrer	赫德雷		babel	
+char_4011_lessng	止颂	leithanien		
+char_4098_vvana	薇薇安娜	leithanien		
+char_245_cello	塑心	laterano		
+char_4116_blkkgt	锏	kjerag	karlan	
+char_4117_ray	莱伊	rim		
+char_4121_zuole	左乐	yan		
+char_2025_shu	黍	yan	sui	
+char_4123_ela	艾拉			rainbow
+char_4132_ascln	阿斯卡纶	rhodes	sweep	
+char_4134_cetsyr	魔王	rhodes		
+char_4133_logos	逻各斯	rhodes	elite	
+char_1035_wisdel	维什戴尔		babel	
+char_4145_ulpia	乌尔比安	egir	abyssal	
+char_4146_nymph	妮芙	rhodes		
+char_4138_narant	娜仁图亚	sargon		
+char_4058_pepe	佩佩	sargon		
+char_4141_marcil	玛露西尔			laios
+char_1019_siege2	维娜·维多利亚	victoria		
+char_1502_crosly	弑君者	rhodes		
+char_4026_vulpis	忍冬	siracusa		
+char_1038_whitw2	荒芜拉普兰德	siracusa		
+char_1039_thorn2	引星棘刺	iberia		
+char_1040_blaze2	烛煌	rhodes	elite	
+char_2026_yu	余	yan	sui	
+char_4010_etlchi	隐德来希	rhodes		
+char_450_necras	死芒	victoria	tara	
+char_4179_monstr	Mon3tr	rhodes		
+char_4194_rmixer	信仰搅拌机	laterano		
+char_4193_lemuen	蕾缪安	laterano		
+char_1041_angel2	新约能天使	lungmen	penguin	
+char_1042_phatm2	酒神	victoria		
+char_1043_leizi2	司霆惊蛰	yan		
+char_4195_radian	电弧	rhodes	elite	
+char_4202_haruka	遥	higashi		
+char_1044_hsgma2	斩业星熊	lungmen	lgd	
+char_4182_oblvns	丰川祥子			mujica
+char_4204_mantra	真言	rhodes	elite	
+char_1047_halo2	溯光星源	columbia	rhine	
+char_1046_sbell2	圣聆初雪	kjerag		
+char_1045_svash2	凛御银灰	kjerag		
+char_4212_nasti	娜斯提	columbia	rhine	
+char_4056_titi	缇缇	sargon		
+char_1050_chen3	赤刃明霄陈	yan		
+char_2027_wang	望	yan	sui	
+char_4037_demetr	贝洛内	siracusa		
+char_1051_headb2	怒潮凛冬	ursus		student
+char_4226_veen	维伊	ursus		
+char_4228_closur	可露希尔	rhodes		
+char_1052_kalts2	凯尔希·思衡托	rhodes		
+char_1048_orchd2	焰狐龙梓兰	rhodes		reserve6
+char_4229_aphris	谬因	columbia		
+char_4230_mcnist	机械师	rhodes	elite	
+char_4235_thumpy	珊比	rim		
+char_1015_aglna2	予愿安洁莉娜	rhodes		
+char_4217_makoto	结城理			sees
+char_4231_clemnt	克莱门莎	egir		
+char_4246_dminon	国度	ursus		
+char_4244_tocka	冻河	ursus		
+char_4247_oxi	塔露拉	ursus		
+char_4152_morphs	莫菲丝	victoria		
+char_128_plosis	白面鸮	columbia	rhine	
+char_115_headbr	凛冬	ursus		student
+char_102_texas	德克萨斯	lungmen	penguin	
+char_106_franka	芙兰卡	columbia	blacksteel	
+char_155_tiger	因陀罗	victoria	glasgow	
+char_140_whitew	拉普兰德	siracusa		
+char_143_ghost	幽灵鲨	egir	abyssal	
+char_129_bluep	蓝毒	iberia		
+char_204_platnm	白金	kazimierz		
+char_219_meteo	陨星	rhodes		
+char_002_amiya	阿米娅	rhodes		
+char_166_skfire	天火	victoria		
+char_242_otter	梅尔	columbia	rhine	
+char_108_silent	赫默	columbia	rhine	
+char_171_bldsk	华法琳	rhodes		
+char_148_nearl	临光			followers
+char_144_red	红	rhodes	sweep	
+char_107_liskam	雷蛇	columbia	blacksteel	
+char_201_moeshd	可颂	lungmen	penguin	
+char_163_hpsts	火神	minos		
+char_145_prove	普罗旺斯	siracusa		
+char_158_milu	守林人	rhodes		
+char_173_slchan	崖心	kjerag		
+char_174_slbell	初雪	kjerag		
+char_195_glassb	真理	ursus		student
+char_101_sora	空	lungmen	penguin	
+char_215_mantic	狮蝎	sargon		
+char_241_panda	食铁兽	lungmen		
+char_230_savage	暴行	rim		
+char_164_nightm	夜魔	victoria		
+char_220_grani	格拉尼	victoria		
+char_308_swire	诗怀雅	lungmen	lgd	
+char_348_ceylon	锡兰	columbia	siesta	
+char_326_glacus	格劳克斯	iberia		
+char_274_astesi	星极	columbia		
+char_131_flameb	炎客	rhodes		
+char_279_excu	送葬人	laterano		
+char_275_breeze	微风	victoria		
+char_325_bison	拜松	lungmen		
+char_243_waaifu	槐琥	lungmen		lee
+char_261_sddrag	苇草	victoria		
+char_356_broca	布洛卡	siracusa		chiave
+char_367_swllow	灰喉	rhodes		
+char_383_snsant	雪雉	lungmen		
+char_226_hmau	吽	lungmen		lee
+char_306_leizi	惊蛰	yan		
+char_252_bibeak	柏喙	sami		
+char_379_sesa	慑砂	sargon		
+char_333_sidero	铸铁	minos		
+char_254_vodfox	巫恋	siracusa		
+char_401_elysm	极境	rhodes		
+char_378_asbest	石棉	rim		
+char_343_tknogi	月禾	higashi		
+char_405_absin	苦艾	ursus		student
+char_373_lionhd	莱恩哈特	rim		
+char_345_folnic	亚叶	rhodes		
+char_294_ayer	断崖	rim		
+char_336_folivo	稀音	sargon		
+char_344_beewax	蜜蜡	sargon		
+char_349_chiave	贾维	siracusa		chiave
+char_218_cuttle	安哲拉	egir	abyssal	
+char_411_tomimi	特米米	sargon		
+char_415_flint	燧石	sargon		
+char_388_mint	薄绿	victoria		
+char_365_aprl	四月	rim		
+char_265_sophia	鞭刃	kazimierz		
+char_346_aosta	奥斯塔	siracusa		chiave
+char_436_whispr	絮雨	iberia		
+char_1001_amiya2	阿米娅(近卫)	rhodes		
+char_451_robin	罗宾	columbia		
+char_214_kafka	卡夫卡	columbia		
+char_338_iris	爱丽丝	victoria		
+char_402_tuye	图耶	sargon		
+char_1011_lava2	炎狱炎熔	rhodes		
+char_455_nothin	乌有	yan		
+char_459_tachak	战车			rainbow
+char_457_blitz	闪击			rainbow
+char_458_rfrost	霜华			rainbow
+char_304_zebra	暴雨	rhodes		
+char_363_toddi	熔泉	victoria		
+char_475_akafyu	赤冬	higashi		
+char_369_bena	贝娜	victoria		
+char_478_kirara	绮良	higashi		
+char_486_takila	龙舌兰	bolivar		
+char_421_crow	羽毛笔	bolivar		
+char_473_mberry	桑葚	yan		
+char_431_ashlok	灰毫	kazimierz	pinus	
+char_449_glider	蜜莓	rim		
+char_496_wildmn	野鬃	kazimierz	pinus	
+char_489_serum	蚀清	columbia		
+char_4013_kjera	耶拉	kjerag		
+char_422_aurora	极光	kjerag		
+char_4025_aprot2	暮落	victoria		
+char_4019_ncdeer	九色鹿	yan		
+char_1021_kroos2	寒芒克洛丝	rhodes		
+char_476_blkngt	夜半	rim		
+char_492_quercu	夏栎	rhodes		
+char_4036_forcer	见行者	laterano		
+char_4016_kazema	风丸	higashi		
+char_4045_heidi	海蒂	victoria		
+char_4040_rockr	洛洛	victoria		
+char_433_windft	掠风	columbia		
+char_4043_erato	埃拉托	minos		
+char_4047_pianst	车尔尼	leithanien		
+char_1024_hbisc2	濯尘芙蓉	rhodes		
+char_135_halo	星源	columbia	rhine	
+char_1027_greyy2	承曦格雷伊	rhodes		
+char_4054_malist	至简	sargon		
+char_497_ctable	晓歌	rhodes		
+char_4032_provs	但书	kazimierz		
+char_4066_highmo	海沫	iberia		
+char_157_dagda	达格达	victoria	glasgow	
+char_4071_peper	明椒	rhodes		
+char_466_qanik	雪绒	sami		
+char_4014_lunacu	子月	siracusa		
+char_4017_puzzle	谜图	victoria		
+char_297_hamoni	和弦	victoria	tara	
+char_4078_bdhkgt	截云	yan		
+char_493_firwhl	火哨	rim		
+char_4083_chimes	铎铃	yan		
+char_1030_noirc2	火龙S黑角	rhodes		action4
+char_154_morgan	摩根	victoria	glasgow	
+char_464_cement	洋灰	rim		
+char_4006_melnte	玫拉	columbia		
+char_498_inside	隐现	laterano		
+char_4015_spuria	空构	laterano		
+char_341_sntlla	寒檀	sami		
+char_4102_threye	凛视	sami		
+char_4106_bryota	苍苔	columbia	siesta	
+char_488_buildr	青枳	columbia	siesta	
+char_4104_coldst	冰酿	columbia		
+char_4105_almond	杏仁	columbia	blacksteel	
+char_4110_delphn	戴菲恩	victoria		
+char_494_vendla	刺玫	victoria		
+char_499_kaitou	折光	leithanien		
+char_4109_baslin	深律	leithanien		
+char_4114_harold	哈洛德	victoria		
+char_194_leto	烈夏	ursus		student
+char_4081_warmy	温米	rim		
+char_4119_wanqin	万顷	yan		
+char_4122_grabds	小满	yan		
+char_4023_rfalcn	红隼	sargon		
+char_4126_fuze	导火索			rainbow
+char_4124_iana	双月			rainbow
+char_4125_rdoc	医生			rainbow
+char_4131_odda	奥达	rhodes		
+char_446_aroma	阿罗玛	siracusa		
+char_1036_fang2	历阵锐枪芬	rhodes		
+char_1037_amiya3	阿米娅(医疗)	rhodes		
+char_4137_udflow	深巡	egir		
+char_4079_haini	海霓	egir		
+char_4147_mitm	渡桥	rhodes		
+char_4151_tinman	锡人	columbia		
+char_4139_papyrs	莎草	sargon		
+char_4140_lasher	衡沙	sargon		
+char_4143_sensi	森西			laios
+char_4144_chilc	齐尔查克			laios
+char_4142_laios	莱欧斯			laios
+char_4162_cathy	凯瑟琳	victoria		
+char_487_bobb	波卜	columbia		
+char_4148_philae	菲莱	sargon		
+char_4155_talr	裁度	siracusa		
+char_4163_rosesa	瑰盐	iberia		
+char_4164_tecno	特克诺	bolivar		
+char_4172_xingzh	行箸	yan		
+char_4052_surfer	寻澜	columbia	blacksteel	
+char_4173_nowell	诺威尔	victoria		
+char_4177_brigid	水灯心	victoria	tara	
+char_4171_wulfen	钼铅	sargon		
+char_4178_alanna	阿兰娜	rim		
+char_4187_graceb	聆音	bolivar		
+char_4198_christ	Miss.Christine	victoria		
+char_4191_tippi	蒂比	columbia		
+char_4196_reckpr	录武官	yan		
+char_4199_makiri	松桐	higashi		
+char_4203_kichi	吉星	higashi		
+char_4185_amoris	祐天寺若麦			mujica
+char_4186_tmoris	八幡海铃			mujica
+char_4183_mortis	若叶睦			mujica
+char_4184_dolris	三角初华			mujica
+char_4207_branch	折桠	ursus		
+char_394_hadiya	哈蒂娅	sargon		
+char_4211_snhunt	雪猎	kjerag		
+char_4213_skybx	天空盒	columbia		
+char_4214_cairn	响石	columbia		
+char_4166_varkis	摆渡人	minos		
+char_1022_flwr2	撷英调香师	rhodes		
+char_4221_ju	矩	yan		
+char_4222_taraxa	风絮	yan		
+char_4031_liesel	复奏	siracusa		
+char_4223_botany	伯塔尼	ursus		
+char_4224_turdus	乌啾	ursus		
+char_4225_tanya	裂响	ursus		
+char_1049_catap2	雷狼龙S空爆	rhodes		reserve6
+char_4234_pedro	佩德洛	bolivar		
+char_4236_tmslot	时隙	rim		
+char_4237_jcinta	嘉辛塔	rim		
+char_4219_yukari	岳羽由加莉			sees
+char_4218_aigis	埃癸斯			sees
+char_4232_hbound	旅骨	iberia		
+char_393_toledo	德·托莱多	iberia		
+char_4169_caledo	镜匠	rhodes		
+char_4245_alga	奥尔佳	ursus		
+char_4241_renatu	初旬	victoria		
+char_4240_roland	罗兰	victoria		
+char_285_medic2	Lancet-2	rhodes		
+char_286_cast3	Castle-3	rhodes		
+char_502_nblade	夜刀	rhodes		action4
+char_500_noirc	黑角	rhodes		action4
+char_503_rang	巡林者	rhodes		action4
+char_501_durin	杜林	rhodes		action4
+char_009_12fce	12F	rhodes		
+char_376_therex	THRM-EX	rhodes		
+char_4000_jnight	正义骑士号	kazimierz	pinus	
+char_4077_palico	泰拉大陆调查团	rhodes		
+char_4091_ulika	U-Official	rhodes		
+char_4093_frston	Friston-3	rhodes		
+char_4136_phonor	PhonoR-0	rhodes		
+char_4188_confes	CONFESS-47	laterano		
+char_4227_gallus	GALLUS²	rhodes		
+char_4215_buddy	罗德岛隐秘队	rhodes		
+char_4220_kormr	虎狼丸			sees
+char_504_rguard	预备干员-近战			
+char_507_rsnipe	预备干员-狙击			
+char_506_rmedic	预备干员-后勤			
+char_505_rcast	预备干员-术师			
+char_514_rdfend	预备干员-重装			
+char_508_aguard	Sharp			
+char_511_asnipe	Stormeye			
+char_509_acast	Pith			
+char_510_amedic	Touch			
+char_513_apionr	郁金香			
+char_600_cpione	预备干员-先锋(卫戍协议)			
+char_601_cguard	预备干员-近卫(卫戍协议)			
+char_602_cdfend	预备干员-重装(卫戍协议)			
+char_603_csnipe	预备干员-狙击(卫戍协议)			
+char_604_ccast	预备干员-术师(卫戍协议)			
+char_605_cmedic	预备干员-医疗(卫戍协议)			
+char_606_csuppo	预备干员-辅助(卫戍协议)			
+char_607_cspec	预备干员-特种(卫戍协议)			
+char_608_acpion	郁金香(卫戍协议)			
+char_609_acguad	Sharp(卫戍协议)			
+char_610_acfend	Mechanist(卫戍协议)			
+char_611_acnipe	Stormeye(卫戍协议)			
+char_612_accast	Pith(卫戍协议)			
+char_613_acmedc	Touch(卫戍协议)			
+char_614_acsupo	Raidian(卫戍协议)			
+char_615_acspec	Misery(卫戍协议)			
+char_616_pithst	盟约·辅助干员			
+char_617_sharp2	领主·Sharp			
+char_512_aprot	暮落(集成战略)			
+char_618_acrbot	“暴躁铁皮”			

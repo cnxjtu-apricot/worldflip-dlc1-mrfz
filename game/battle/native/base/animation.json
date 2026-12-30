@@ -1,0 +1,194 @@
+{
+  "frames": [
+    {
+      "file": "f00.png",
+      "end": 10,
+      "offset": [
+        -12,
+        -11
+      ]
+    },
+    {
+      "file": "f01.png",
+      "end": 13,
+      "offset": [
+        -12,
+        -11
+      ]
+    },
+    {
+      "file": "f02.png",
+      "end": 15,
+      "offset": [
+        -12,
+        -11
+      ]
+    },
+    {
+      "file": "f03.png",
+      "end": 16,
+      "offset": [
+        -12,
+        -11
+      ]
+    },
+    {
+      "file": "f04.png",
+      "end": 18,
+      "offset": [
+        -12,
+        -11
+      ]
+    },
+    {
+      "file": "f05.png",
+      "end": 22,
+      "offset": [
+        -12,
+        -11
+      ]
+    },
+    {
+      "file": "f06.png",
+      "end": 32,
+      "offset": [
+        -12,
+        -11
+      ]
+    },
+    {
+      "file": "f07.png",
+      "end": 34,
+      "offset": [
+        -12,
+        -11
+      ]
+    },
+    {
+      "file": "f08.png",
+      "end": 36,
+      "offset": [
+        -12,
+        -11
+      ]
+    },
+    {
+      "file": "f09.png",
+      "end": 38,
+      "offset": [
+        -12,
+        -11
+      ]
+    },
+    {
+      "file": "f10.png",
+      "end": 40,
+      "offset": [
+        -12,
+        -11
+      ]
+    },
+    {
+      "file": "f11.png",
+      "end": 42,
+      "offset": [
+        -12,
+        -11
+      ]
+    },
+    {
+      "file": "f12.png",
+      "end": 52,
+      "offset": [
+        -12,
+        -11
+      ]
+    },
+    {
+      "file": "f13.png",
+      "end": 55,
+      "offset": [
+        -12,
+        -11
+      ]
+    },
+    {
+      "file": "f14.png",
+      "end": 57,
+      "offset": [
+        -12,
+        -11
+      ]
+    },
+    {
+      "file": "f15.png",
+      "end": 58,
+      "offset": [
+        -12,
+        -11
+      ]
+    },
+    {
+      "file": "f16.png",
+      "end": 60,
+      "offset": [
+        -12,
+        -11
+      ]
+    },
+    {
+      "file": "f17.png",
+      "end": 64,
+      "offset": [
+        -12,
+        -11
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "begin": 1,
+      "end": 10,
+      "name": "deactivate",
+      "kind": "once"
+    },
+    {
+      "begin": 11,
+      "end": 22,
+      "name": "open",
+      "kind": "pass"
+    },
+    {
+      "begin": 23,
+      "end": 32,
+      "name": "activate",
+      "kind": "once"
+    },
+    {
+      "begin": 33,
+      "end": 42,
+      "name": "touch",
+      "kind": "pass"
+    },
+    {
+      "begin": 43,
+      "end": 52,
+      "name": "off",
+      "kind": "once"
+    },
+    {
+      "begin": 53,
+      "end": 64,
+      "name": "close",
+      "kind": "goto",
+      "target": "deactivate"
+    }
+  ],
+  "native_frame": {
+    "name": "battle/field_object/world_tree/tree_forest/rotation_panel/.gen/tree_forest_rotation_panel/f",
+    "scale": 6,
+    "smoothing": false,
+    "x": -32,
+    "y": -31
+  }
+}
